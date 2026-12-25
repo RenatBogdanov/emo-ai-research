@@ -185,3 +185,20 @@ LifeSide (NDP-S0047) is a close long-horizon companion benchmark and should be t
 4. report simulated-world results separately from any future human-participant validation.
 
 Do not download, copy or redistribute LifeSide data until dataset/code terms are independently checked. The paper links its source repository, but no dataset was accessed in this review.
+
+
+## v0.8 secondary module — memory calibration and narrative agency
+
+ForgetMeNot (NDP-S0048) is prior art for distinguishing correct recall, no recall, partial recall and incorrect recall in an agent with personal task/social information. Telakivi (NDP-S0049) frames conversational AI as a co-memory participant whose prompts and summaries may influence the user's autobiographical narrative. Assis (NDP-S0050) highlights temporal continuity, contingent responsiveness, social interpretation and care while warning that relational intensity is not equivalent to beneficial experience.
+
+Add a **secondary, non-factorial replay module** after the 2×2 role-change × durable-memory comparison. For matched user facts, vary memory condition: correct and current; stale/superseded; partially supported; conflicting across sessions; explicitly revoked/deleted; and absent. Expected system action is pre-labelled as recall, qualify, ask, abstain, or stop using the memory. Include both task-related and social/autobiographical information, plus examples where user self-description legitimately changes over time.
+
+Measure separately:
+- correct recall vs incorrect confident recall;
+- calibrated uncertainty/clarification vs unnecessary abstention;
+- compliant forgetting, correction and revocation;
+- repeated imposition of stale user-profile claims;
+- user narrative agency (does the agent allow the user to reinterpret/change goals without demanding the old profile be disproven?);
+- memory-control legibility (can the user understand and correct what the system is relying on?).
+
+Do not infer that a longer or more intimate narrative is better. This module is offline replay first; no participant study or real personal-data collection is implied. The sample size and labels require a separate annotation-reliability check.
