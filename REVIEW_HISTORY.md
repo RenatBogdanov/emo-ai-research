@@ -77,3 +77,12 @@
 - Removed any implication that a new general-purpose long-horizon companion benchmark is needed. Candidate extension is limited to explicit peer/advisor mode switching and evidence-sensitive agent stance in long-horizon same-user interaction, which the checked LifeSide task taxonomy does not explicitly score.
 - Added Q-R7 and LifeSide comparison notes to evidence map, architecture and pilot. NDP-S0015–S0047 are prior-viewed seeds, excluded from independent formal database hit counts.
 - Formal database searches, hit counts, exports and screening remain unexecuted. PR #14 remains draft/open/unmerged.
+
+
+## 2026-12-25 — NDP-011 v0.9 memory-calibration and co-memory extension
+
+- Added NDP-S0048 ForgetMeNot (2014; three sessions; recall/forget/partial/incorrect recall), NDP-S0049 Telakivi (2026; human-AI co-memory and autobiographical narrative agency), and NDP-S0050 Assis (2026; critical integrative relational-design framework, not a systematic review or validated scale).
+- Added Q-R8 and Q-R9 to search protocol. Seed exclusion range now NDP-S0015–S0050.
+- Added a secondary offline replay module for calibrated recall, qualification, asking, abstention, forgetting/revocation, stale user narratives and user control. The primary role-change × durable-memory 2×2 remains unchanged.
+- NDP-011 exploratory source count is 36 (NDP-S0015–S0050). Formal database retrieval, exports, hit counts, dedup and independent screening remain unexecuted.
+- PR #14 remains draft/open/unmerged.
