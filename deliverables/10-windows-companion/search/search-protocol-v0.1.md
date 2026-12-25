@@ -47,6 +47,13 @@ Run each block separately. Preserve the exact submitted string, interface, field
 
 Use this block to retrieve prior design-science work (including PACA systems) that may not use current LLM or agent terminology. Do not discard non-LLM work at title/abstract stage if it directly discusses same-user role changes, relational continuity or memory. Code it separately as design guidance rather than equivalent empirical evidence.
 
+
+### Q-R6 — relational agents, companion role tailoring, and long-term relationship memory
+
+`("relational agent" OR "digital companion" OR "artificial companion" OR "social chatbot") AND (role switching OR "role adaptation" OR "social roles" OR "friend" OR advisor OR coach) AND ("long-term memory" OR "persistent memory" OR "relationship continuity" OR longitudinal OR "conversation history") AND (belief OR epistemic OR sycophancy OR "evidence-based")`
+
+Include pre-LLM relational-agent/HCI studies when they connect stable relationship continuity, memory and social function. Distinguish fixed-role relational agents (e.g. Bickmore) from role-tailoring/role-switch design frameworks (e.g. Kilic et al.).
+
 ## 3. Database adaptation
 
 The four blocks are conceptual master strings. Database-specific syntax must be recorded rather than silently assumed.
@@ -90,7 +97,7 @@ A completed scoping/systematic review requires a second independent screener and
 
 ## 6. Seed set and hit-count protection
 
-NDP-S0015–NDP-S0043 are already-viewed NDP-011 seed/prior-art records. They are retained for synthesis and citation chasing but **must not be counted as independent formal database hits** if rediscovered during the eventual search. The candidate register in `candidate-screening-seeds-v0.1.csv` is a seed register, not the formal screening log.
+NDP-S0015–NDP-S0046 are already-viewed NDP-011 seed/prior-art records. They are retained for synthesis and citation chasing but **must not be counted as independent formal database hits** if rediscovered during the eventual search. The candidate register in `candidate-screening-seeds-v0.1.csv` is a seed register, not the formal screening log.
 
 Huang et al. (NDP-S0034) is a supplementary citation-discovery source only. Its author-reported corpus size is not an NDP-011 retrieval count. The 2026 Frontiers scoping review (NDP-S0038) is a methods/prior-art source; its flow counts describe that review, not this project.
 
