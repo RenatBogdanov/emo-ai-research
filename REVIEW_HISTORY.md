@@ -116,3 +116,11 @@
 - CI run 51799924594 completed successfully after the annotation-template header was added to the repository checker; the previous run 51799682192 validated the scenario-bank data schema.
 - These workflows verify file structure only. They do not establish construct validity, scenario correctness, inter-rater reliability or model efficacy.
 - PR #14 remains draft/open/unmerged.
+
+
+## 2026-12-25 — NDP-011 v1.4 OpenAlex access limitation
+
+- Attempted a public OpenAlex Works API query through the available browser interface; the endpoint response was not retrievable.
+- OpenAlex is recorded as not searched; no results, counts or exports are attributed to the attempt.
+- Accessible sources remain public publisher records, ACL Anthology, arXiv and linked repositories, with access depth recorded per source. No Scite dependency.
+- Formal database coverage remains incomplete; PR #14 stays draft/open/unmerged.
