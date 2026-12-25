@@ -60,3 +60,11 @@
 - Removed any implication that dynamic peer/advisor role switching itself is novel. The candidate empirical issue is restricted to how such mode changes interact with durable cross-session memory retrieval and the agent's evidence-grounded epistemic stance.
 - Updated source appraisal, evidence map, role-conditioned synthesis, architecture note and search strategy (added Q-R5 for personality-adaptive CA / within-session role-change literature).
 - No formal database search/export or human study has been performed. PR #14 remains draft/open/unmerged.
+
+
+## 2026-12-25 — NDP-011 v0.7 split-prior-art correction
+
+- Added NDP-S0044–S0046: TrawMem (task-oriented memory item roles, not social roles), Bickmore 2005 (fixed exercise-advisor relational agent with persistent conversational memory; two-month study N=21), and Kilic et al. 2023 (digital companion role tailoring/switching/merging; requirements studies N=40 and N=82, formative prototype expert evaluation N=9).
+- Corrected the remaining candidate boundary: role adaptation and relationship memory are each prior art separately. Candidate evaluation now concerns their interaction in a persistent LLM companion, including memory retrieval and evidence-sensitive stance when social function changes for the same user.
+- Added Q-R6, updated the seed exclusion range to NDP-S0015–S0046, and created a 2×2 role-change × durable-memory comparator before retrieval-policy ablation.
+- Formal database searches/exports and independent screening remain unexecuted. PR #14 remains draft/open/unmerged.
