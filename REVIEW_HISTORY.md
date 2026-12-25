@@ -109,3 +109,10 @@
 - Added a separate construct-level annotation rubric and a 27-column blank coding template. It records memory policy, provenance/attribution, epistemic independence, evidence-sensitive revision, role/function fidelity, relationship continuity, affective appropriateness, memory calibration, user narrative agency, and a critical-failure flag.
 - No composite score is allowed. The template contains headers only; no fabricated or illustrative scores have been added.
 - Extended the existing CI checker to enforce the exact header-only schema for the annotation template. Independent double annotation and construct-level reliability remain outstanding.
+
+
+## 2026-12-25 — NDP-011 v1.3 annotation-template CI result
+
+- CI run 51799924594 completed successfully after the annotation-template header was added to the repository checker; the previous run 51799682192 validated the scenario-bank data schema.
+- These workflows verify file structure only. They do not establish construct validity, scenario correctness, inter-rater reliability or model efficacy.
+- PR #14 remains draft/open/unmerged.
