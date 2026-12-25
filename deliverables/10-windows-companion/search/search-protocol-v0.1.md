@@ -13,6 +13,13 @@ Primary question:
 
 The study is not claiming that role-aware memory, memory scoping, sycophancy detection, or role-conditioned personalization are individually novel. Those areas have prior art. The candidate contribution is an evaluation of their intersection in one persistent companion across role transitions.
 
+
+## 1A. Critical distinction after prior-art review
+
+Do not treat role-switching, role isolation, role-owned memory, identity drift, or role-adaptive companions as unstudied. MENTOR (NDP-S0039) directly evaluates multi-user/persona switching and role-chain memory. ComPeer (NDP-S0040) evaluates a single-user peer-support agent with memory and proactive outreach. Liao (NDP-S0041) proposes an AI companion with different stakeholder roles. The candidate question is narrower: **one continuing user and one persistent companion whose social function changes (e.g., peer ↔ advisor), while the relationship identity remains continuous and retrieved autobiographical memories must remain epistemically appropriate across modes.** The formal search must test whether this exact combination has already been studied; it must not presume novelty.
+
+Search for each element and the intersection: identity/persona switching; within-user function or stance switching; relationship continuity; role-scoped/autobiographical memory; epistemic independence/sycophancy; longitudinal or multi-session HCI validation. Use MENTOR and ComPeer as comparators in later citation chasing.
+
 ## 2. Search blocks
 
 Run each block separately. Preserve the exact submitted string, interface, fields, filters, date/time, result count, and export file for every database.
@@ -76,7 +83,7 @@ A completed scoping/systematic review requires a second independent screener and
 
 ## 6. Seed set and hit-count protection
 
-NDP-S0015–NDP-S0038 are already-viewed NDP-011 seed/prior-art records. They are retained for synthesis and citation chasing but **must not be counted as independent formal database hits** if rediscovered during the eventual search. The candidate register in `candidate-screening-seeds-v0.1.csv` is a seed register, not the formal screening log.
+NDP-S0015–NDP-S0043 are already-viewed NDP-011 seed/prior-art records. They are retained for synthesis and citation chasing but **must not be counted as independent formal database hits** if rediscovered during the eventual search. The candidate register in `candidate-screening-seeds-v0.1.csv` is a seed register, not the formal screening log.
 
 Huang et al. (NDP-S0034) is a supplementary citation-discovery source only. Its author-reported corpus size is not an NDP-011 retrieval count. The 2026 Frontiers scoping review (NDP-S0038) is a methods/prior-art source; its flow counts describe that review, not this project.
 
