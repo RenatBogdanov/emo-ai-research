@@ -138,3 +138,8 @@ For memory outcomes, distinguish at least: (a) irrelevant memory use, (b) repeti
 - Database hit counts: **not available**.
 - Deduplication and formal screening: **not started**.
 - Next step: connect/access licensed databases, execute each block, export RIS/BibTeX/CSV with full metadata, and start a version-aware screening ledger. If licensed access remains unavailable, continue only with explicitly labelled public-index searches and do not claim systematic coverage.
+
+
+### Open-access index access note (2026-12-25)
+
+An attempt was made to open the public OpenAlex Works API through the available browser interface using a targeted query for AI companions, memory and role switching. The endpoint response was not retrievable in this environment. Therefore OpenAlex is **not counted as searched**, no hit count/export is reported, and no records are attributed to that attempted call. Scite is not a required resource. The accessible evidence layer for this pass consists of public publisher pages, ACL Anthology records, arXiv pages and repository-linked materials, with each source's access depth explicitly recorded in SOURCES.md.
