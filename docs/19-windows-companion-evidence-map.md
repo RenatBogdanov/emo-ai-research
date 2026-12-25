@@ -5,6 +5,8 @@
 
 ## Краткий вывод
 
+**Обновление v0.3 — role-conditioned personalization:** новые источники S0029–S0034 сужают оставшийся candidate gap. Kelley & Riedl показывают, что персонализация может повышать affective alignment, но её эффект на epistemic independence зависит от роли (advisor vs peer). StateMem/PoS покрывают task/world state, Belief Engine — proposition-level stance, Scope Before You Persist — retrieval scope, а TMA-NM — action authority. Поэтому следующий вопрос — может ли один долгоживущий companion переключаться между peer/advisor/collaborator, сохраняя тепло без потери независимости суждений и без переноса role-specific памяти в неподходящий контекст. Это всё ещё гипотеза, не установленная новизна.
+
 **Обновление 2026-12-25 v0.3:** ещё шесть работ (NDP-S0029–NDP-S0034) сужают возможный вклад снова. Kelley & Riedl напрямую показывают role-dependent personalization: advisor vs peer; StateMem и PoS покрывают temporal/current state и task/world belief; Scope Before You Persist — retrieval/certification scope; TMA-NM — origin-bound action authority; обзор Huang et al. показывает широкое поле explicit belief agents. Возможный вклад уже не «typed memory + belief ledger», а проверка, может ли долгоживущий companion переключать peer/advisor/collaborator roles и усиливать affective alignment без потери epistemic independence, при этом не смешивая agent beliefs, user/project state и action authority. Это всё ещё candidate gap; full systematic search не завершён.
 
 
@@ -120,22 +122,28 @@ PASB preprint reports 45.0%→71.9% mean Max-FR@3 (+27.0 points); the live proje
 
 ## Дополнительные архитектурные и экспериментальные артефакты
 
-- [Architecture hypotheses v0.1](../deliverables/10-windows-companion/architecture-hypotheses-v0.1.md) — разделяет agent-side identity/opinion ledger, attributed episodes, reflection, interest/curiosity worker, Windows context adapter, initiative scheduler и permission broker.
-- [Offline pilot protocol v0.1](../deliverables/10-windows-companion/pilot-protocol-v0.1.md) — уточняет сравнения prompt-only / summary-memory / structured state, отдельный curiosity-loop ablation и synthetic Windows-event replay. Human-facing study остаётся за отдельным ethics/privacy gate.
+- [Architecture hypotheses v0.3](../deliverables/10-windows-companion/architecture-hypotheses-v0.3.md) — разделяет semantic state, provenance/scope/authority и interaction role/presentation.
+- [Offline pilot protocol v0.3](../deliverables/10-windows-companion/pilot-protocol-v0.3.md) — отделяет Phase A state-lifecycle comparators от Phase B role × personalization × challenge и dynamic role-transition replay. Human-facing study остаётся за отдельным ethics/privacy gate.
 - [Six-product landscape](../deliverables/10-windows-companion/product-landscape.md) — расширяет публичный feature scan до шести продуктов; claims по-прежнему не считаются эффективностью.
 
 ## Следующий решающий шаг
 
-Сначала провести воспроизводимый поиск и полнотекстовое извлечение по NDP-011, затем построить карту механизмов и их ограничений. Только после этого выбирать первую архитектуру. В качестве узкого технического пилота предлагается сначала проверить устойчивость агентских предпочтений и обоснованное обновление мнения под контролируемым пользовательским давлением/новыми доказательствами; scheduling инициативы изучать отдельным следующим модулем. Это не human-subject study и не доказательство качества отношений.
+Сначала провести воспроизводимый поиск и полнотекстовый скрининг для Q13–Q15 и citation chasing прямых prior-art работ; затем Phase A сравнивает task/world state, proposition-level stance и origin/scope controls. Phase B изолированно проверяет peer/advisor/collaborator roles × personalization × challenge, затем dynamic role transitions и cross-role retrieval. Это offline study, не human-subject study и не доказательство качества отношений.
 
 ## Ограничения текущей версии
 
-- Было просмотрено четырнадцать научных источников трека из разных типов доказательств и шесть публичных product artefacts; это целевой reconnaissance, а не систематическая подборка.
+- Было просмотрено двадцать научных источников трека из разных типов доказательств и шесть публичных product artefacts; это целевой reconnaissance, а не систематическая подборка.
 - Для NDP-S0015 и NDP-S0016 изучены доступные HTML-тексты/аннотации и релевантные разделы; не выполнено независимое повторение анализа.
 - Для NDP-S0018 использованы доступные метаданные и аннотация/preview; полный извлечённый набор 21 исследования не кодировался.
 - Для NDP-S0019 использована издательская страница с аннотацией; полный текст не был доступен для чтения в этой сессии.
 - Для NDP-S0020 использована издательская аннотация, без повторного анализа статей и данных.
 - Для NDP-S0021 использованы аннотация и вводные разделы препринта; полный репликационный запуск не выполнялся.
+- Для NDP-S0029 использованы синтетические personas/interactions; многотуровая часть применяла один backbone, role drift независимо не измерялся.
+- Для NDP-S0030 использован synthetic LLM-rendered corpus, closed-pool grading и явные state dependencies; это не real-user companion memory.
+- Для NDP-S0031 использованы агентские task/diagnosis benchmarks; не relationship or persona data.
+- Для NDP-S0032 — frozen-model code repair streams и девять code contract families; не personal memory.
+- Для NDP-S0033 — formal action-authority/threat-model benchmark; it is not a truthfulness measure for free-text answers.
+- Для NDP-S0034 — living survey authors' own curated corpus; 602/265 are not NDP-011 retrieval counts.
 - По продуктам изучались только публичные описания и документация; feature claims не проверены hands-on.
 - Scopus, Web of Science, ACM DL, IEEE Xplore, PsycINFO, PubMed и ACL Anthology не были запрошены через формальные search exports. Нет hit counts, dedup flow или screening counts.
 - Нет экспериментов с пользователями, данных активности Windows, prototype benchmark runs или заявлений о причинном эффекте.
