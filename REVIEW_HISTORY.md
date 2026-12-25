@@ -32,3 +32,13 @@
 
 
 - **2026-12-25 · Targeted evidence reappraisal and role-aware v0.3 revision in draft [PR #14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), NDP-011.** Added NDP-S0029–S0034: Kelley & Riedl on role-dependent personalization; StateMem on evolving state; PoS on explicit task/world beliefs; Scope Before You Persist on certification-scope-matched retrieval; TMA-NM on origin-bound authority; and a living survey of belief-state research. This narrows the candidate contribution again: not a new belief ledger, state tracker, scoped retrieval or authority gate, but an evaluation of whether a persistent Windows companion can increase affective alignment while retaining epistemic independence across peer/advisor/collaborator roles and role transitions, without cross-role memory contamination. Architecture v0.3 separates semantic state, provenance/scope/authority and interaction role/presentation. Pilot v0.3 separates Phase A state mechanisms from Phase B role × personalization × challenge and role-transition replay. Formal database retrieval/screening, benchmark implementation/runs, product runtime evaluation and human study remain outstanding. PR stays draft and unmerged.
+
+
+## 2026-12-25 — NDP-011 v0.4 exploratory reappraisal
+
+- Scope: role-conditioned personalization, over-personalization, cross-domain memory leakage, role-owned memory, and socioaffective companion evidence.
+- Added source records: NDP-S0035–S0038. Evidence status: official EMNLP proceedings metadata/abstract for OP-Bench; arXiv preprint and selected HTML passages for structured memory; arXiv abstract for RoMem; full HTML methods/results for the Frontiers scoping review.
+- Added reproducible query blocks, database-adaptation notes, inclusion/exclusion and dedup rules, and explicit access status. No formal Scopus/WoS/IEEE/PsycINFO/PubMed query or export was executed; ACL/ACM and arXiv were viewed at individual-record level only.
+- Revised confirmatory Phase B role contrast to peer ↔ advisor; collaborator is exploratory because direct source support is currently thinner.
+- Limitations: seed register is not a screening log; all NDP-S0015–S0038 records are excluded from any future independent hit count. No independent second screener, formal PRISMA flow, benchmark run, prototype, or human-participant study exists.
+- PR #14 remains draft/open/unmerged. No merge was performed.
