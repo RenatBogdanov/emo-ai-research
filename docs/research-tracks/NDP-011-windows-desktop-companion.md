@@ -200,3 +200,8 @@ NDP-S0015–NDP-S0021; product artefacts NDP-P0001–NDP-P0004; уже вклю�
 - Product hands-on audit: not run.
 - Prototype/benchmark: not built or run.
 - Human-participant study: not started.
+
+
+## Supplementary architecture and offline pilot
+
+The detailed candidate component decomposition is documented in [architecture hypotheses v0.1](../../deliverables/10-windows-companion/architecture-hypotheses-v0.1.md). The staged comparisons and pre-labelled scenarios are specified in [offline pilot protocol v0.1](../../deliverables/10-windows-companion/pilot-protocol-v0.1.md). These are engineering hypotheses, not validated design requirements. They deliberately separate agent-side state/memory-write governance from curiosity and initiative timing; no live Windows sensing or human-participant experiment is part of the first stage.

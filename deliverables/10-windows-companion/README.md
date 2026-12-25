@@ -5,7 +5,9 @@
 - Протокол: [NDP-011 research protocol](../../docs/research-tracks/NDP-011-windows-desktop-companion.md)
 - Исследовательская карта: [evidence map](../../docs/19-windows-companion-evidence-map.md)
 - Поведенческая спецификация: [v0.1](behavioural-spec-v0.1.md)
-- Product feature scan: [CSV](product-feature-evidence.csv)
+- Product feature scan: [CSV evidence table](product-feature-evidence.csv) · [six-product landscape](product-landscape.md)
+- Architecture hypotheses: [v0.1](architecture-hypotheses-v0.1.md)
+- Detailed offline evaluation: [pilot protocol v0.1](pilot-protocol-v0.1.md)
 
 ## Состояние
 
@@ -16,7 +18,8 @@
 1. Разделены научные источники о persona stability, memory/reflection, curiosity, proactive interaction, interruptibility и longitudinal relationship outcomes.
 2. Отдельно учтены публичные Windows-компаньоны. Их feature claims не смешиваются с результатами научных исследований.
 3. Сформулированы наблюдаемые поведенческие свойства и сбои, которые можно будет тестировать.
-4. Предложен порядок технической проверки: agent-side opinion state → curiosity/discovery-to-use → attention-aware initiative → opt-in longitudinal evaluation.
+4. Предложен порядок технической проверки: agent-side opinion state → provenance-aware memory writes → curiosity/discovery-to-use → attention-aware initiative → opt-in longitudinal evaluation.
+5. Добавлены архитектурная декомпозиция и отдельный offline-пилот с ablations; ни один компонент не объявляется валидированным.
 
 ## Что не сделано
 

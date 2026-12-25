@@ -43,9 +43,10 @@
 [Issue #13](https://github.com/RenatBogdanov/emo-ai-research/issues/13) · [Draft PR #14](https://github.com/RenatBogdanov/emo-ai-research/pull/14) · [Evidence map](docs/19-windows-companion-evidence-map.md) · [Protocol](docs/research-tracks/NDP-011-windows-desktop-companion.md)
 
 - Уточнён целевой сценарий: постоянный Windows-компаньон с маскотом, устойчивым агентским состоянием, собственными интересами, самостоятельным поиском информации и уместной инициативой.
-- Проведён ограниченный web-index reconnaissance семи научных источников и четырёх публичных продуктовых артефактов. Это не систематический обзор и не исчерпывающий market scan.
-- Подтверждено пересечение продуктовых функций у Mellow, AURA, Ami и AI Desktop Pet. Не найдено независимого продольного подтверждения того, что feature claims этих продуктов обеспечивают согласованность мнений, evidence-based revision, meaningful curiosity и attention-aware timing.
-- Подготовлены 12 тестируемых поведенческих свойств, failure modes, протокол Q1–Q9 и гипотеза первого offline-пилота по устойчивости и обоснованному пересмотру мнений.
+- Проведён ограниченный web-index reconnaissance девяти научных источников и шести публичных продуктовых артефактов. Это не систематический обзор и не исчерпывающий market scan.
+- Подтверждено пересечение продуктовых функций у Mellow, AURA, Ami, AI Desktop Pet, Kuro и Spidy. Не найдено независимого продольного подтверждения того, что feature claims этих продуктов обеспечивают согласованность мнений, evidence-based revision, meaningful curiosity и attention-aware timing.
+- Подготовлены 12 тестируемых поведенческих свойств, протокол Q1–Q9, архитектурная декомпозиция и детальный staged offline pilot: structured agent-state/write-gate ablation, curiosity discovery-to-use и synthetic event replay для scheduler timing.
 - Формальные запросы в Scopus, Web of Science, ACM DL, IEEE Xplore, PsycINFO, PubMed и ACL Anthology не выполнены; hit counts, dedup и screening отсутствуют. Никакой научный пробел не объявляется established.
 - Нет hands-on аудита desktop-продуктов, прототипа, benchmark runs, Windows activity data или исследований с участниками. Требования privacy/consent и отдельной этической процедуры сохранены как блокирующие для будущего longitudinal study.
-- Трек не меняет статусы NDP-008 и не утверждает NDP-009; связанные draft PR остаются отдельными решениями.
+- Дополнительно зарегистрированы PASB (persistent sycophancy at the durable-write boundary) и SycoDrift (validity-aware personalization/sycophancy); оба — препринты, требующие независимой оценки.
+- Трек не меняет статусы NDP-008 и не утверждает NDP-009. PR #14 остаётся draft для отдельного решения владельца.

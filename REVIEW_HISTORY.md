@@ -23,3 +23,6 @@
 - Разделять planned, amended и post hoc analysis.
 - Сохранять прежние записи при коррекции: исправление добавляет новый след, а не стирает историю.
 - Отдельно сообщать, изменились ли статусы утверждений, PROGRESS и публичный README.
+
+
+- **2026-12-25 · Расширение draft [PR #14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), NDP-011.** После обнаружения параллельного draft PR #15 материалы были сверены и консолидированы в исходной ветке #14; PR #15 закрывается как дубликат после переноса непересекающихся артефактов. PR #14 дополнен source records NDP-S0022–S0023 (PASB и SycoDrift), product records NDP-P0005–P0006 (Kuro и Spidy), расширенной шестипродуктовой сравнительной картой, архитектурными гипотезами и отдельным offline pilot protocol. Это уточняет механизм memory-write governance и добавляет проверяемые ablations для curiosity и initiative timing, но не повышает статус candidate gap до established. Formal database searches, full-text screening, product runtime trials, benchmark execution and human study всё ещё не выполнены. PR остаётся draft; научная и архитектурная валидность не подтверждена.
