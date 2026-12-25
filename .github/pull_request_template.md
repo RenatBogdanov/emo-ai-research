@@ -42,3 +42,11 @@
 - [ ] Обновлён PROGRESS.md, если изменился этап.
 - [ ] README менялся только при существенном изменении научного вывода.
 - [ ] В diff нет приватных данных, секретов, локальных путей или неразрешённых материалов.
+
+
+## Strategic decision checkpoint
+
+- [ ] This PR changes project scope, North Star, research priorities, constructs, metrics, architecture, or experiment design.
+- [ ] If yes, it remains a draft until an independent critique and explicit owner review.
+- [ ] Strongest alternative explanation and costs/trade-offs are documented.
+- [ ] CI status is not presented as evidence of scientific validity or owner approval.
