@@ -14,6 +14,8 @@
 
 - **2026-12-25 · [PR #10](https://github.com/RenatBogdanov/emo-ai-research/pull/10).** Послеслияния синхронизация журналов: исправлена промежуточная формулировка статуса PR #9 и добавлен фактический merge SHA. Научные выводы, лицензия и исследовательские данные не менялись; новых источников не использовано.
 
+- **2026-12-25 · Draft [PR #15](https://github.com/RenatBogdanov/emo-ai-research/pull/15), NDP-011 / Issue #13.** Подготовлен прикладной research package v0.1 для Windows desktop companion: исследовательский протокол, публичный feature scan шести продуктов, поведенческая спецификация, архитектурные гипотезы и staged offline pilot. Существенная коррекция новизны: desktop AI mascot, proactive desktop pet, memory-enabled avatar и локальные модели уже присутствуют в публичных описаниях AURA by Layar Digital, AI Desktop Pet, Mellow, Ami, Kuro и Spidy; продуктовые страницы не подтверждают устойчивость взглядов, качество curiosity или longitudinal relationship outcomes. Литературная разведка добавила PERSIST, Stable Personas, Generative Agents, proactive-VA review, HAIR systematic review, interruption study, environmental-curiosity preprint, PASB и SycoDrift. Новизна возможна только как проверяемая интеграция механизмов и оценок, но её наличие пока не доказано. Нет formal database search, systematic screening, full-text risk appraisal, independent product testing, benchmark execution, prototype or human-participant study. PR remains draft and awaits separate owner review; no merge decision has been made.
+
 ## Правила ведения
 
 - Добавлять новую датированную запись на каждый слитый PR.

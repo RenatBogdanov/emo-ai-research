@@ -16,6 +16,7 @@
 | NDP-006 | Эксперимент A–E | Проектный черновик | Первичные исходы, расчёт мощности, ясная единица рандомизации; факторный/ablation-дизайн, если нужно разделить компоненты | Открыт |
 | NDP-007 | Психометрическая оценка цифровой личности | Исследовательский вопрос | Проверка валидности существующих шкал и необходимость нового инструмента | Открыт |
 | NDP-008 | Внешняя валидность benchmark-ов длинной цифровой личности | Exploratory scoping review; исходный тезис об отсутствии общего benchmark-а отозван после обнаружения REMP; учтены LOCOMO-CONV, AgenticLOCI и LoCoMo-Plus | Сверить full text, проверить права наборов, запустить воспроизводимую репликацию и bridge-validity matrix; не заявлять систематическую полноту | [Issue #3](https://github.com/RenatBogdanov/emo-ai-research/issues/3) · [PR #4](https://github.com/RenatBogdanov/emo-ai-research/pull/4) влит; exploratory review продолжается |
+| NDP-011 | Windows desktop companion: устойчивые агентские взгляды, memory governance, curiosity и attention-aware proactivity | Exploratory protocol v0.1 и продуктовый feature scan; гипотезы не подтверждены | Выполнить систематический поиск/скрининг; извлечь полные данные; затем offline baseline/ablation для identity-state и memory-write gate | [Issue #13](https://github.com/RenatBogdanov/emo-ai-research/issues/13) · [Draft PR #15](https://github.com/RenatBogdanov/emo-ai-research/pull/15); owner review pending |
 
 ## Журнал завершённых изменений
 
@@ -27,6 +28,7 @@
 | 2026-12-25 | GOV-002 | [#8](https://github.com/RenatBogdanov/emo-ai-research/pull/8) | Обновлена публичная витрина проекта, добавлены русскоязычное руководство сообщества, правила поведения и структурированные формы для исследовательских предложений/проверки источников | Научные выводы не менялись; следующий шаг — рассмотреть PR и отдельно применить About metadata (description/topics) |
 | 2026-12-25 | GOV-003 | [#9](https://github.com/RenatBogdanov/emo-ai-research/pull/9) | Принята стандартная MIT для оригинальных материалов проекта; добавлены текст LICENSE, badge, оговорка о материалах третьих лиц и CI-проверка | Влит squash-коммитом `4a4dfccfdccf34e590e5adbf56d8ed99215a0982`; PR head CI success; научные выводы не менялись |
 | 2026-12-25 | GOV-004 | [#10](https://github.com/RenatBogdanov/emo-ai-research/pull/10) | Послеслияния обновлены записи PR #9: фактический merge SHA и успешные проверки внесены в журналы | Документационная синхронизация; научные выводы не менялись; новые первичные научные источники не использовались |
+| 2026-12-25 | NDP-011 — Issue #13 | [#15](https://github.com/RenatBogdanov/emo-ai-research/pull/15) | Подготовлен exploratory пакет для Windows-компаньона: RQ/protocol, обзор шести продуктов, поведенческая спецификация, архитектурные гипотезы и offline pilot. Предварительный scan опровергает широкую новизну desktop AI mascot/idle proactivity/memory, но не проверяет качество реализации | Draft PR; 9 научных источников и 6 product records зарегистрированы. Нет систематических database searches, полнотекстового appraisal, benchmark runs, runtime trials или human study. Ждёт отдельного owner review |
 
 ## Правила журнала
 
