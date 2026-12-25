@@ -36,6 +36,45 @@ EXPECTED_HEADERS = {
         "uncertainty", "risk_of_bias", "transferability_to_ai",
         "limitations", "contradictions", "strongest_rival",
         "next_decisive_test", "reviewed_by", "review_date",
+    ],    "templates/measure-evidence-matrix.csv": [
+        "measure_id",
+        "source_id",
+        "measure_name",
+        "construct_definition",
+        "target_agent_role",
+        "application_domain",
+        "modality",
+        "interaction_horizon",
+        "unit_of_analysis",
+        "evaluator_type",
+        "data_origin",
+        "item_or_metric_type",
+        "content_validity",
+        "structural_validity",
+        "internal_consistency",
+        "test_retest_or_interrater",
+        "convergent_validity",
+        "discriminant_validity",
+        "criterion_validity",
+        "predictive_validity",
+        "cross_validation_or_invariance",
+        "responsiveness_or_temporal_sensitivity",
+        "sample_size",
+        "independent_cohorts",
+        "behavioral_trace",
+        "task_or_game_outcome",
+        "human_outcome",
+        "benchmark_environment",
+        "judge_type",
+        "data_availability",
+        "code_availability",
+        "license_status",
+        "transferability_notes",
+        "limitations",
+        "reviewer_id",
+        "full_text_status",
+        "screening_status",
+        "notes",
     ],
 }
 
@@ -87,6 +126,43 @@ def check_csv_templates() -> list[str]:
     return errors
 
 
+def check_measure_evidence_deliverable() -> list[str]:
+    errors: list[str] = []
+    relative_path = "deliverables/03-evidence-matrix/NDP-010-measure-evidence-matrix.csv"
+    path = ROOT / relative_path
+    try:
+        with path.open("r", encoding="utf-8-sig", newline="") as stream:
+            reader = csv.DictReader(stream)
+            rows = list(reader)
+            headers = reader.fieldnames or []
+    except OSError as exc:
+        return [f"{relative_path}: cannot read: {exc}"]
+
+    expected = EXPECTED_HEADERS["templates/measure-evidence-matrix.csv"]
+    if headers != expected:
+        errors.append(f"{relative_path}: header does not match the extraction template")
+        return errors
+    if not rows:
+        errors.append(f"{relative_path}: expected at least one pilot extraction row")
+
+    seen_ids: set[str] = set()
+    for row_number, row in enumerate(rows, start=2):
+        measure_id = (row.get("measure_id") or "").strip()
+        source_id = (row.get("source_id") or "").strip()
+        if not measure_id:
+            errors.append(f"{relative_path}:{row_number}: missing measure_id")
+        elif measure_id in seen_ids:
+            errors.append(f"{relative_path}:{row_number}: duplicate measure_id {measure_id}")
+        seen_ids.add(measure_id)
+        if not source_id:
+            errors.append(f"{relative_path}:{row_number}: missing source_id")
+        if not (row.get("full_text_status") or "").strip():
+            errors.append(f"{relative_path}:{row_number}: missing full_text_status")
+        if not (row.get("screening_status") or "").strip():
+            errors.append(f"{relative_path}:{row_number}: missing screening_status")
+    return errors
+
+
 def check_license() -> list[str]:
     errors: list[str] = []
     path = ROOT / "LICENSE"
@@ -123,13 +199,13 @@ def check_governance_files() -> list[str]:
 
 
 def main() -> int:
-    errors = check_license() + check_json_template() + check_csv_templates() + check_governance_files()
+    errors = check_license() + check_json_template() + check_csv_templates() + check_measure_evidence_deliverable() + check_governance_files()
     if errors:
         print("Repository checks FAILED:")
         for error in errors:
             print(f"- {error}")
         return 1
-    print("Repository checks PASSED: MIT license, JSON schema, CSV templates and governance files.")
+    print("Repository checks PASSED: MIT license, JSON templates, extraction CSV schemas, NDP-010 pilot evidence matrix and governance files.")
     return 0
 
 

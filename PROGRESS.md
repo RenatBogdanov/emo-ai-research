@@ -1,6 +1,6 @@
 # Прогресс проекта
 
-Обновлено: 2026-12-25 после exploratory-аудита NDP-008 (PR #4) и фиксации его слияния.
+Обновлено: 2026-12-25. NDP-008 опубликован; NDP-010 открыт как exploratory measurement-validity audit (Issue #11).
 
 | Этап | Работы | Статус | Что подтверждено / что осталось |
 |---|---|---|---|
@@ -36,3 +36,14 @@
 - Предварительная ниша сужена до внешней/критериальной валидности: насколько synthetic role-play, in-situ memory, preference update и реальные человеческие outcomes можно связать на одной системе и одних заранее определённых метриках.
 - Отдельно зарегистрированы права на REMP и ICMI data; никакие внешние наборы или пользовательские данные не копировались в репозиторий.
 - Следующий этап: расширить воспроизводимый поиск и полнотекстовый скрининг; затем, при соблюдении лицензий, воспроизвести технические benchmark baseline-и. Human-subject research отложен до отдельной этической процедуры.
+
+
+## Отдельный исследовательский трек NDP-010 — валидность измерений и переносимость
+
+[Issue #11](https://github.com/RenatBogdanov/emo-ai-research/issues/11) · [Протокол](docs/research-tracks/NDP-010-measurement-validity-audit.md) · [Первичная карта новизны/измерений](docs/18-measurement-landscape-and-novelty-audit.md)
+
+- Расширенная разведка выявила существенное покрытие по всем трём ролям: ASAQ/HADQ/CI-Tex; Dialogue-SWE-Bench и SWE-chat; player studies по NPC coherence, perceived believability/trust/engagement; HEART-Bench и PersonaEval. Источники NDP-S0028–NDP-S0046 зарегистрированы в SOURCES.md.
+- Уточнён главный вывод: отсутствие исследований/метрик в любой из трёх ролей уже нельзя предполагать. Потенциальная ниша — не новая универсальная шкала, а проверка переносимости измерений и связей между human ratings, поведенческими traces и независимыми task/player outcomes.
+- Создана 38-полевая extraction matrix; выполнен первый pilot extraction для 12 разных instruments/frameworks/corpora. CI проверяет заголовок шаблона, структуру пилотной матрицы, уникальность measure_id и обязательные поля provenance/status.
+- Протокол дополнен запросами по interactive coding agents, валидности LLM evaluators и NPC/player outcomes. Seed/prior-viewed set: NDP-S0028–NDP-S0046; formal Scopus/WoS/ACM/IEEE/PsycINFO/PubMed/ACL database searches, hit counts, deduplication and full screening ещё не завершены.
+- Новых human-subject studies, пользовательских данных или benchmark runs не проводилось. Это exploratory map; выводы о полноте и первенстве пока запрещены.
