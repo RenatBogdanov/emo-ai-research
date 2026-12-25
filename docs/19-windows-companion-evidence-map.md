@@ -205,3 +205,10 @@ Five more records (NDP-S0039–S0043) prevent a broad novelty claim:
 This distinction is between **identity isolation** (do not conflate different users/personas) and **within-relationship functional adaptation** (the same companion serves different conversational functions for the same person). MENTOR addresses the former directly; ComPeer addresses a fixed peer relationship; Liao supplies role-adaptive design context. Whether the exact intersection has already been tested remains unknown pending formal retrieval and screening.
 
 The revised search protocol now explicitly searches the intersection and marks NDP-S0015–S0043 as prior-viewed seed records excluded from independent formal hit counts.
+
+
+## v0.6 — role switching itself is not novel (2026-12-25)
+
+A full-text check of Ahmad et al. (NDP-S0043) materially sharpens the prior-art boundary. Their DP4 (Principle of Social Role) recommends that users may choose roles such as friend or therapist; the expert evaluation discussion records a suggestion that the PACA should be able to change social role situationally, even within one session. The work is design-science guidance and expert evaluation, not an empirical deployment of same-session dynamic role switching with durable memory. Therefore **role switching within one relationship is already explicit design prior art** and must not be presented as our novel contribution.
+
+The candidate empirical question is now specifically about the *consequences of mode switching for persistent memory and epistemic behaviour*: when a single companion moves between peer-like and advisor-like functions for the same user, which previously stored user memories are retrieved, when are they appropriately relevant, and do they bias the agent's evidence-based stance? This combination remains unverified rather than novel. A formal search must actively look for PACA/personality-adaptive agents with longitudinal memory and factual-independence outcomes.
