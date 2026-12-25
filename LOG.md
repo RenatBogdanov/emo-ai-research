@@ -40,6 +40,8 @@
 
 | 2026-12-25 | NDP-011 v0.8 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Добавлен NDP-S0047 LifeSide (2026): long-horizon simulated companion benchmark, 2,000 personas, 24–36 month trajectories, 111,674 tasks; зарегистрирован NDP-D0009 с правами на датасет pending. Novelty correction: no new lifelong-companion benchmark claim; possible extension is peer/advisor role transition + agent-side evidence-sensitive stance beyond LifeSide's explicit taxonomy. | Draft, не влит; full database retrieval and screening remain pending |
 
+| 2026-12-25 | NDP-011 v0.9 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Добавлены NDP-S0048–S0050: ForgetMeNot (memory recall/forgetting over three sessions), Telakivi 2026 (human-AI co-memory and narrative agency), Assis 2026 (critical integrative relational-design review). В pilot добавлен отдельный secondary replay module: recall/qualify/ask/abstain/forget/revoke for stale, conflicting or evolving autobiographical information. Source count 36 (NDP-S0015–S0050); seed register and Q-R8/Q-R9 updated. | Draft, не влит; formal database retrieval remains not run |
+
 ## Правила журнала
 
 - Не переписывать старый результат без отдельной записи о коррекции.
