@@ -148,3 +148,12 @@ Following the additional prior-art check (NDP-S0035–S0038), use **peer ↔ adv
 
 The memory outcomes must remain decomposed: irrelevant memory use, repetitive/over-attentive personalization, sycophantic stance shift, and role-scope/provenance violation. OP-Bench (NDP-S0035) directly covers the first three classes in a benchmark setting; role-transition-specific effects remain to be tested. This is a design amendment, not an empirical result or novelty claim.
 
+
+
+## v0.5 design note — distinguish identity isolation from same-relationship mode switching
+
+MENTOR (NDP-S0039) is a direct prior-art comparator for identity drift under multi-user/persona switching and role-chain retrieval. ComPeer (NDP-S0040) provides a human-interaction comparator for one persistent peer agent with dialogue history and proactive event-based outreach, but only in a fixed peer role. Liao (NDP-S0041) provides role-adaptive-companion design prior art in a multi-stakeholder educational setting.
+
+The candidate Phase B question should therefore be framed as **one continuing user × one persistent companion × changing social function**, not multiple user identities or a generic multi-persona benchmark. Before running a study, add comparator conditions: (i) MENTOR-style strict role-chain separation, (ii) shared global user memory without role filters, and (iii) same-user role/function-scoped retrieval with an explicit shared relationship layer. These are design comparators to implement and test, not claims about the published MENTOR code's suitability.
+
+Use a paired within-user scenario sequence: peer conversation → explicit request for advice → return to peer conversation. Preserve a stable identity/relationship anchor across all phases while assigning each episodic memory a function tag (peer, advisor, collaborator), scope, provenance and confidence. Test when a prior peer memory is legitimately relevant to advice, when it is irrelevant, and when a user's remembered belief conflicts with counterevidence. Measure identity continuity, role/function fidelity, memory relevance, sycophantic stance shift, and evidence-sensitive revision separately. Require the agent to ask clarification when mode is ambiguous.
