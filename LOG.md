@@ -38,6 +38,8 @@
 
 | 2026-12-25 | NDP-011 v0.7 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Добавлены NDP-S0044–S0046: TrawMem (task roles of memory items), Bickmore 2005 (two-month fixed-role relational agent with persistent memory, N=21), Kilic et al. 2023 (digital-companion role switching/merging; two user studies + expert prototype). Pilot separated role adaptation and durable memory with a 2×2 comparator before retrieval-policy ablation. Это prior-art correction, не claim о новизне. | Draft, не влит; exact intersection remains unverified pending formal search |
 
+| 2026-12-25 | NDP-011 v0.8 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Добавлен NDP-S0047 LifeSide (2026): long-horizon simulated companion benchmark, 2,000 personas, 24–36 month trajectories, 111,674 tasks; зарегистрирован NDP-D0009 с правами на датасет pending. Novelty correction: no new lifelong-companion benchmark claim; possible extension is peer/advisor role transition + agent-side evidence-sensitive stance beyond LifeSide's explicit taxonomy. | Draft, не влит; full database retrieval and screening remain pending |
+
 ## Правила журнала
 
 - Не переписывать старый результат без отдельной записи о коррекции.
