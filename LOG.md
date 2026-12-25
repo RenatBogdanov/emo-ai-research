@@ -30,6 +30,8 @@
 | 2026-12-25 | NDP-011 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14) | Targeted reappraisal расширил корпус NDP-011 до NDP-S0015–NDP-S0034. Новые источники выявляют role-dependent personalization effects (Kelley/Riedl), state tracking (StateMem), task beliefs (PoS), scoped persistence (Scope Before You Persist), origin-bound action authority (TMA-NM) и survey/citation graph. Novelty сужена до role-conditioned personalization без cross-role epistemic drift; v0.3 pilot separates Phase A state mechanisms and Phase B role × personalization × challenge | Draft, не влит; следующий шаг — формальный database search/full-text extraction и проверка первого узкого offline-пилота |
 | 2026-12-25 | GOV-004 | [#10](https://github.com/RenatBogdanov/emo-ai-research/pull/10) | Послеслияния обновлены записи PR #9: фактический merge SHA и успешные проверки внесены в журналы | Документационная синхронизация; научные выводы не менялись; новые первичные научные источники не использовались |
 
+| 2026-12-25 | NDP-011 v0.4 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Зафиксированы NDP-S0035–S0038, reproducible search protocol v0.1, screening-seed register и корректировка Phase B (peer ↔ advisor confirmatory; collaborator exploratory). Formal database search по-прежнему не выполнен; hit counts, exports и dedup отсутствуют. | Draft, не влит; следующий шаг — database retrieval/export и независимый screening |
+
 ## Правила журнала
 
 - Не переписывать старый результат без отдельной записи о коррекции.
