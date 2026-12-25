@@ -14,6 +14,8 @@
 
 - **2026-12-25 · [PR #10](https://github.com/RenatBogdanov/emo-ai-research/pull/10).** Послеслияния синхронизация журналов: исправлена промежуточная формулировка статуса PR #9 и добавлен фактический merge SHA. Научные выводы, лицензия и исследовательские данные не менялись; новых источников не использовано.
 
+- **2026-12-25 · [Draft PR #12](https://github.com/RenatBogdanov/emo-ai-research/pull/12), NDP-010.** Подготовлена exploratory карта измерительных инструментов и переноса между developer agents, general assistants и NPC. Зафиксирован протокол v0.1, 38-полевая extraction matrix, CI schema check и источники NDP-S0028–NDP-S0046. Основной результат разведки — широкая тема naturalness не уникальна; прямые меры есть во всех трёх профилях, но они измеряют разные единицы/слои и различаются по validity evidence. Потенциальная ниша сужена до cross-role measurement transfer и criterion linkage; отсутствие такой работы не утверждается. Источники различной полноты, database-specific searches/hit counts/full screening не выполнены; это draft и не систематический обзор. Новых human-subject studies, пользовательских данных и benchmark runs не проводилось. Ожидается owner critique; PR не готов к merge.
+
 ## Правила ведения
 
 - Добавлять новую датированную запись на каждый слитый PR.
