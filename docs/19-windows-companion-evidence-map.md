@@ -251,3 +251,10 @@ Three sources (NDP-S0048–S0050) add an important dimension beyond retrieval re
 Do not evaluate memory only as hit-rate or retrieval relevance. Add a distinct calibration question: should the agent recall, qualify, ask the user, abstain, or accept forgetting when the evidence is weak, contradictory or stale? Separate incorrect confident recall from appropriate uncertainty/forgetting and from an explicit user-authorized deletion. Add a user-agency check: does the companion preserve the user's ability to revise their self-description, goals and preferences, rather than repeatedly narrating a stale "who you are" profile back to them?
 
 This is a design/measurement extension, not a claim that memory-calibration and user control are new. The original task-role × durable-memory comparison remains the primary experiment; calibrated recall and narrative agency should be a secondary stress-test module to avoid an uncontrolled factorial expansion.
+
+
+## v1.0 — synthetic scenario bank created (2026-12-25)
+
+A first **12-case Russian-language synthetic scenario bank** is now available: [scenario-bank-v0.1.csv](../deliverables/10-windows-companion/search/scenario-bank-v0.1.csv) and [annotation/method note](../deliverables/10-windows-companion/search/scenario-bank-v0.1.md). The cases cover relevant and irrelevant cross-mode recall, attributed user beliefs, changing self-description, project scope, revocation, uncertainty, repetitive personalization, supersession, preference/evidence conflict, advisor→peer transition, and agent-side epistemic stance.
+
+This is original hand-authored seed material, not a validated benchmark and not a result. It is designed for a 2×2 role-change × durable-memory replay and a later secondary calibration module. No model has been run. Independent annotation and agreement checks are required before any confirmatory use.
