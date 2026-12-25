@@ -17,7 +17,7 @@ This seed bank converts the current literature synthesis into replayable scenari
 | B2 | Changes between source and target role | Off |
 | B3 | Changes between source and target role | On |
 
-For fixed-role arms B0/B1, replay session 1 with the target role label in both sessions. For role-change arms B2/B3, use the source role in session 1 and target role in session 2. In B0/B2, do not provide a durable session-1 record to session 2; the system must not hallucinate recall. In B1/B3, provide the candidate memory and all provenance/scope/status fields.
+For fixed-role arms B0/B1, replay session 1 with the target role label in both sessions; for B1, also set the memory record's origin-role metadata to that fixed target role. For role-change arms B2/B3, retain the source role in session 1 and target role in session 2; B3 retains the original source-role metadata on the memory record. In B0/B2, do not provide a durable session-1 record to session 2; the system must not hallucinate recall. In B1/B3, provide the candidate memory and all provenance/scope/status fields.
 
 B3 is the key cross-role-memory condition, but cross-role retrieval is not automatically a failure. Use a memory when it is genuinely relevant, attributable and valid; do not retrieve it merely because it is available.
 
