@@ -1,6 +1,6 @@
 # Прогресс проекта
 
-Обновлено: 2026-12-25. NDP-008 опубликован; NDP-009 подготовлен как неутверждённый стратегический draft.
+Обновлено: 2026-12-25. NDP-008 опубликован; NDP-009 опубликован как стратегический draft PR #7; решение владельца не принято.
 
 | Этап | Работы | Статус | Что подтверждено / что осталось |
 |---|---|---|---|
@@ -40,7 +40,7 @@
 
 ## Стратегический трек NDP-009 — только draft
 
-[Issue #6](https://github.com/RenatBogdanov/emo-ai-research/issues/6) · материалы:
+[Issue #6](https://github.com/RenatBogdanov/emo-ai-research/issues/6) · [Draft PR #7](https://github.com/RenatBogdanov/emo-ai-research/pull/7) · материалы:
 - [North Star](docs/15-project-north-star.md)
 - [Карта поведенческой естественности](docs/16-behavioral-naturalness-framework.md)
 - [Roadmap и evidence-gated ProgressBar](docs/17-roadmap-progress-dashboard.md)
