@@ -16,6 +16,7 @@
 | NDP-006 | Эксперимент A–E | Проектный черновик | Первичные исходы, расчёт мощности, ясная единица рандомизации; факторный/ablation-дизайн, если нужно разделить компоненты | Открыт |
 | NDP-007 | Психометрическая оценка цифровой личности | Исследовательский вопрос | Проверка валидности существующих шкал и необходимость нового инструмента | Открыт |
 | NDP-008 | Внешняя валидность benchmark-ов длинной цифровой личности | Exploratory scoping review; исходный тезис об отсутствии общего benchmark-а отозван после обнаружения REMP; учтены LOCOMO-CONV, AgenticLOCI и LoCoMo-Plus | Сверить full text, проверить права наборов, запустить воспроизводимую репликацию и bridge-validity matrix; не заявлять систематическую полноту | [Issue #3](https://github.com/RenatBogdanov/emo-ai-research/issues/3) · [PR #4](https://github.com/RenatBogdanov/emo-ai-research/pull/4) влит; exploratory review продолжается |
+| NDP-010 | Валидность измерений и переносимость benchmark-ов между interactive AI roles | Exploratory mapping; выявлены ASAQ/HADQ/CI-Tex и domain-specific benchmarks; база ещё не искалась систематически | Зафиксировать точные поиски/счётчики, скрининг инструментов, виды валидности и прямые cross-context/criterion evidence | [Issue #11](https://github.com/RenatBogdanov/emo-ai-research/issues/11) · PR in preparation |
 
 ## Журнал завершённых изменений
 
