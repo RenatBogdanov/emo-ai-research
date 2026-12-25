@@ -61,6 +61,19 @@ Include pre-LLM relational-agent/HCI studies when they connect stable relationsh
 
 Include broad lifelong-companion benchmarks even if they do not explicitly test role switching. Code their coverage separately and identify which missing dimensions—if any—remain (e.g., explicit social function, evidence-based disagreement, real-user longitudinal validation).
 
+
+### Q-R8 — memory calibration, forgetting and incorrect recall
+
+`("conversational agent" OR "intelligent virtual agent" OR "AI companion" OR chatbot) AND (remember* OR forget* OR "memory recall" OR "incorrect recall" OR "memory accuracy") AND (personal information OR autobiographical OR social OR task-related) AND (believability OR trust OR enjoyment OR naturalness OR privacy)`
+
+Include older pre-LLM HCI experiments where personal social/task information is remembered across sessions. Extract whether the system should recall, abstain, partially forget, or ask confirmation; treat incorrect recall as a separate failure mode.
+
+### Q-R9 — human–AI co-memory and autobiographical narrative agency
+
+`("human-AI co-memory" OR "AI-curated memory" OR "conversational remembering" OR "AI autobiographical memory" OR "shared remembering") AND (companion OR conversational OR relational OR chatbot) AND (identity OR self-narrative OR agency OR privacy OR "memory control")`
+
+Include conceptual/philosophical work as a separate evidence stratum. Do not treat conceptual claims as empirical effects; use them to formulate candidate measures for user control, narrative agency, identity change and correction of stale autobiographical memories.
+
 ## 3. Database adaptation
 
 The four blocks are conceptual master strings. Database-specific syntax must be recorded rather than silently assumed.
@@ -104,7 +117,7 @@ A completed scoping/systematic review requires a second independent screener and
 
 ## 6. Seed set and hit-count protection
 
-NDP-S0015–NDP-S0047 are already-viewed NDP-011 seed/prior-art records. They are retained for synthesis and citation chasing but **must not be counted as independent formal database hits** if rediscovered during the eventual search. The candidate register in `candidate-screening-seeds-v0.1.csv` is a seed register, not the formal screening log.
+NDP-S0015–NDP-S0050 are already-viewed NDP-011 seed/prior-art records. They are retained for synthesis and citation chasing but **must not be counted as independent formal database hits** if rediscovered during the eventual search. The candidate register in `candidate-screening-seeds-v0.1.csv` is a seed register, not the formal screening log.
 
 Huang et al. (NDP-S0034) is a supplementary citation-discovery source only. Its author-reported corpus size is not an NDP-011 retrieval count. The 2026 Frontiers scoping review (NDP-S0038) is a methods/prior-art source; its flow counts describe that review, not this project.
 
