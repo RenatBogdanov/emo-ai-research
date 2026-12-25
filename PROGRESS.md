@@ -42,8 +42,8 @@
 
 [Issue #11](https://github.com/RenatBogdanov/emo-ai-research/issues/11) · [Протокол](docs/research-tracks/NDP-010-measurement-validity-audit.md) · [Первичная карта новизны/измерений](docs/18-measurement-landscape-and-novelty-audit.md)
 
-- Первичная разведка показывает, что широкая рамка естественности взаимодействия не уникальна: уже существуют ASAQ (19 конструктов), HADQ (Capacity × Alignment × Levers × Outcomes), CI-Tex и multi-domain agent benchmarks.
-- Поэтому NDP-010 не строит новую универсальную шкалу. Он проверит validity evidence и domain transfer для трёх ролей: developer/work agents, general assistants и NPCs.
-- Создана extraction matrix для measure × construct × context × validation properties.
-- Использованные seed papers уже просмотрены до фиксации поискового протокола и отдельно исключаются из retrieval counts. Scopus/WoS/ACM/IEEE/PsycINFO/PubMed/ACL database-specific searches, дедупликация и систематический скрининг ещё не завершены.
-- Новых human-subject studies, пользовательских данных или benchmark runs не проводилось. Это exploratory map; выводы о полноте/приоритете пока запрещены.
+- Расширенная разведка выявила существенное покрытие по всем трём ролям: ASAQ/HADQ/CI-Tex; Dialogue-SWE-Bench и SWE-chat; player studies по NPC coherence, perceived believability/trust/engagement; HEART-Bench и PersonaEval. Источники NDP-S0028–NDP-S0046 зарегистрированы в SOURCES.md.
+- Уточнён главный вывод: отсутствие исследований/метрик в любой из трёх ролей уже нельзя предполагать. Потенциальная ниша — не новая универсальная шкала, а проверка переносимости измерений и связей между human ratings, поведенческими traces и независимыми task/player outcomes.
+- Добавлена 38-полевая extraction matrix, её заголовки включены в CI. Проверено точное совпадение заголовков между CSV и tools/check_repository.py.
+- Протокол дополнен запросами по interactive coding agents, валидности LLM evaluators и NPC/player outcomes. Seed/prior-viewed set: NDP-S0028–NDP-S0046; formal Scopus/WoS/ACM/IEEE/PsycINFO/PubMed/ACL database searches, hit counts, deduplication and full screening ещё не завершены.
+- Новых human-subject studies, пользовательских данных или benchmark runs не проводилось. Это exploratory map; выводы о полноте и первенстве пока запрещены.
