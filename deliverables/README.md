@@ -11,7 +11,7 @@
 | 7 | Эксперимент | 07-experiment-protocols/ | Черновик A–E; нужен расчёт мощности и изоляция компонентных эффектов |
 | 8 | Технические импликации | 08-technical-implications/ | 11 модулей как проектные гипотезы, не доказанные улучшения |
 | 9 | Критический обзор | 09-critical-review/ | 12 ограничений на выводы |
-| 10 | Windows desktop companion research package | 10-windows-companion/ | Exploratory evidence map, six-product feature scan, behavioural specification, role-aware architecture and pilot v0.3; 20 track-specific sources; exploratory evidence only, not systematic review or validated architecture |
+| 10 | Windows desktop companion research package | 10-windows-companion/ | Exploratory evidence map, six-product feature scan, behavioural specification, role-aware architecture and pilot v0.3; 36 track-specific seed sources; search-ready but not systematic review; includes a 12-case Russian synthetic scenario-bank v0.1 |
 
 ## Управление исследованием
 
