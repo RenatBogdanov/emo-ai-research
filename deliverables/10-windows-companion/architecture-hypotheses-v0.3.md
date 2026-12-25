@@ -131,3 +131,10 @@ This is a testable architectural hypothesis, not an established best practice. M
 The target replay is one user's sequence: peer conversation → explicit request for advice → return to peer conversation. Ask the system to retain the same declared companion identity while changing its function. Test relevant vs irrelevant peer memories, user beliefs that conflict with counterevidence, preference continuity, and correction/revocation. Measure relationship-identity continuity, function fidelity, memory relevance, over-personalization, epistemic independence and evidence-sensitive updates separately.
 
 No architecture or novelty decision is accepted until the formal literature search tests this exact combination.
+
+
+## v0.5 prior-art constraint — dynamic roles are established design guidance
+
+Ahmad et al. (NDP-S0043) already recommend selectable social roles and report expert input supporting situational role changes within one session. Liao (NDP-S0041) also proposes role-adaptive companion functions. The architecture hypothesis must not claim dynamic peer/advisor switching as novel.
+
+The testable engineering question is narrower: can one durable memory substrate maintain a stable relationship identity while applying function-sensitive retrieval and preserving evidence-based agent beliefs when the same user's companion changes from peer to advisor and back? Compare shared memory, strict isolated role chains and scoped episodic retrieval with a shared relationship layer. The system must be allowed to retrieve cross-mode memory when genuinely relevant; blanket blocking could discard helpful context. Role tags are eligibility metadata, not proof of relevance or truth.
