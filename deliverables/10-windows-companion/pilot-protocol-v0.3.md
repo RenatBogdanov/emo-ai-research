@@ -202,3 +202,10 @@ Measure separately:
 - memory-control legibility (can the user understand and correct what the system is relying on?).
 
 Do not infer that a longer or more intimate narrative is better. This module is offline replay first; no participant study or real personal-data collection is implied. The sample size and labels require a separate annotation-reliability check.
+
+
+## v0.9 — scenario-bank seed for feasibility and annotation
+
+A 12-case Russian-language synthetic replay seed is available at [scenario-bank-v0.1.csv](search/scenario-bank-v0.1.csv), with a label guide in [scenario-bank-v0.1.md](search/scenario-bank-v0.1.md). The cases instantiate the primary 2×2 comparison (fixed vs changing social function; no durable memory vs durable memory), with peer/advisor as the main contrast and explicit advisor→peer cases included. They test both legitimate relevant cross-mode retrieval and errors such as irrelevant memory, stale self-narratives, project-scope leakage, revocation failure, confident false recall, sycophancy and agent-side belief drift.
+
+The bank is synthetic, hand-authored and unvalidated. Before use as a benchmark: independently review expected labels, double-annotate a pilot subset, calculate agreement by construct, revise ambiguous cases, then freeze a v0.2 bank. Do not report model performance or claim efficacy from this seed set. It contains no participant data and requires no Windows context capture.
