@@ -212,3 +212,16 @@ The revised search protocol now explicitly searches the intersection and marks N
 A full-text check of Ahmad et al. (NDP-S0043) materially sharpens the prior-art boundary. Their DP4 (Principle of Social Role) recommends that users may choose roles such as friend or therapist; the expert evaluation discussion records a suggestion that the PACA should be able to change social role situationally, even within one session. The work is design-science guidance and expert evaluation, not an empirical deployment of same-session dynamic role switching with durable memory. Therefore **role switching within one relationship is already explicit design prior art** and must not be presented as our novel contribution.
 
 The candidate empirical question is now specifically about the *consequences of mode switching for persistent memory and epistemic behaviour*: when a single companion moves between peer-like and advisor-like functions for the same user, which previously stored user memories are retrieved, when are they appropriately relevant, and do they bias the agent's evidence-based stance? This combination remains unverified rather than novel. A formal search must actively look for PACA/personality-adaptive agents with longitudinal memory and factual-independence outcomes.
+
+
+## v0.7 — split prior art: role adaptation vs relationship memory
+
+Three additional sources (NDP-S0044–S0046) clarify that the two ingredients of the proposed evaluation already have important separate antecedents:
+
+- **TrawMem (NDP-S0044)** is a 2026 preprint about *task-oriented roles of memory items*: the same memory can directly support one task and serve as a bridge to complementary memories in another. Its use of "role-adaptive" concerns task contribution, not the companion's social role. It reinforces that retrieval should be evaluated by function, not just semantic similarity.
+- **Bickmore (2005; NDP-S0045)** reports a two-month relational-agent study with 21 older adults. The agent used persistent memory of previous conversations to build continuity/common ground, but played a fixed exercise-advisor role and used scripted/menu-driven dialogue. It is an important non-LLM baseline for relationship memory, not a mode-switch study.
+- **Kilic, Weck & Kampik (2023; NDP-S0046)** propose tailoring, switching and merging digital-companion roles. Their design framework includes assistant, coach, health expert and friend-like companion roles, with two questionnaire studies (40 and 82 participants) and a formative prototype evaluation with nine experts. This is direct prior art for role adaptation, but not a longitudinal evaluation of persistent memory or epistemic stance through role transitions.
+
+### Consequence for the study question
+
+The research must not claim to introduce (a) social-role switching, (b) persistent relationship memory, or (c) task-sensitive memory selection. The candidate evaluation is their *interaction*: for the same user, does switching a persistent LLM companion between social functions alter retrieval of autobiographical memories and the agent's evidence-based stance, and can those effects be separated from simple style adaptation? Direct empirical evidence for this exact intersection has not yet been established by this reconnaissance; absence cannot be claimed before formal search and full screening.
