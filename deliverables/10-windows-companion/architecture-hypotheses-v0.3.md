@@ -150,3 +150,12 @@ The relevant test is an *interaction* experiment with matched scenarios and a st
 ## v0.7 — benchmark compatibility and limits
 
 LifeSide (NDP-S0047) provides a broad comparator for lifelong companion memory, user understanding, privacy and emotional support. The architecture hypothesis should not introduce another general-purpose long-term companion benchmark. Instead, evaluate a narrow extension to a benchmark-compatible trajectory: a same-user peer ↔ advisor mode transition, memory retrieved from earlier sessions, and a controlled user-belief/evidence conflict. The retrieval policy is the independent variable; affective quality, memory relevance, and evidence-based stance revision are separate dependent variables. Keep results comparable to LifeSide where its constructs/metrics genuinely align, but do not relabel its companionship judge as epistemic-independence validation.
+
+
+## v0.8 hypothesis — memory calibration and user narrative agency
+
+Memory retrieval must have more than a binary retrieve/do-not-retrieve outcome. Candidate response policy: **recall** when current and well-supported; **qualify** when incomplete or uncertain; **ask** when a decision depends on unresolved conflicting or stale information; **abstain** when provenance or confidence is inadequate; **forget/revoke** when authorized deletion or supersession requires it. This extends relevance filtering; it is not a new claim of novelty.
+
+The companion's user model must remain revisable. Store a user's self-description, goal or preference as an attributed, time-indexed statement or hypothesis, not as an immutable essence. A new aspiration should not be rejected because older records depict the user differently, nor should one exploratory remark be silently promoted to a stable identity. Keep historical state available for audit only when permitted, and separate it from the currently active profile. The user must be able to inspect, correct, supersede and delete memory.
+
+This design concern is informed by ForgetMeNot (NDP-S0048), human-AI co-memory theory (NDP-S0049) and relational design principles (NDP-S0050). It remains a testable hypothesis; no human outcome or efficacy is assumed.
