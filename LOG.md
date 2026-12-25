@@ -42,6 +42,8 @@
 
 | 2026-12-25 | NDP-011 v0.9 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Добавлены NDP-S0048–S0050: ForgetMeNot (memory recall/forgetting over three sessions), Telakivi 2026 (human-AI co-memory and narrative agency), Assis 2026 (critical integrative relational-design review). В pilot добавлен отдельный secondary replay module: recall/qualify/ask/abstain/forget/revoke for stale, conflicting or evolving autobiographical information. Source count 36 (NDP-S0015–S0050); seed register and Q-R8/Q-R9 updated. | Draft, не влит; formal database retrieval remains not run |
 
+| 2026-12-25 | NDP-011 v1.0 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Создан 12-case Russian synthetic scenario bank v0.1 (16-column CSV + annotation guide); covers 2×2 fixed/change role × no/durable memory and memory calibration/epistemic failures. Schema correction applied; all 12 cases now intended to have 16 fields. No model runs or human data; requires independent double annotation and reliability pilot before confirmatory use. | Draft, не влит; feasibility/annotation check next |
+
 ## Правила журнала
 
 - Не переписывать старый результат без отдельной записи о коррекции.
