@@ -1,41 +1,29 @@
-# Карточка извлечения: 27 полей
+# Карточка извлечения и схема данных
 
-| № | Поле | Тип | Описание |
-|---|---|---|---|
-| 1 | id | string | Уникальный идентификатор записи: `NDP-0001` |
-| 2 | title | string | Название работы |
-| 3 | authors | string[] | Авторы |
-| 4 | year | int | Год публикации |
-| 5 | venue | string | Журнал / конференция / издательство |
-| 6 | venue_type | enum | journal / conference / chapter / preprint / report |
-| 7 | doi_or_url | string | DOI или канонический URL |
-| 8 | database | enum[] | Где найдено: OpenAlex, Crossref, Scopus, WoS, PubMed, PsycINFO, ACM DL, IEEE, arXiv, eLibrary, other |
-| 9 | language | enum | en / ru / other |
-| 10 | evidence_type | enum | empirical / meta-analysis / review / theoretical / design-study / survey |
-| 11 | method | string | Метод: эксперимент, опрос, лонгитюд, этнография, моделирование, дизайн-исследование и т.д. |
-| 12 | sample_or_corpus | string | Описание выборки или корпуса/системы |
-| 13 | n | int | Объём выборки (если применимо) |
-| 14 | population | string | Кто участники (студенты, пользователи, клиническая группа и т.д.) |
-| 15 | agent_type | enum | chatbot / ECA / robot / LLM-character / voice-assistant / non-agent |
-| 16 | modality | enum | text / voice / avatar / robot / multimodal |
-| 17 | interaction_duration | enum | single-session / short-term / longitudinal |
-| 18 | constructs_measured | string[] | Измеряемые конструкты |
-| 19 | personality_frameworks | string[] | Личностные фреймворки: Big Five, HEXACO, attachment, curiosity и др. |
-| 20 | perception_outcomes | string[] | Исходы восприятия: naturalness, authenticity, personality, engagement, trust, anthropomorphism, uncanny, irritation |
-| 21 | key_findings | string | Ключевые выводы; формулировки, близкие к тексту |
-| 22 | quantitative_results | string | Величины эффекта и статистики (d, r, OR, CI) — если есть |
-| 23 | limitations | string | Ограничения, заявленные авторами и выявленные при извлечении |
-| 24 | topic_cluster | enum[] | Кластеры A–N (может быть несколько) |
-| 25 | relevance_rating | 0–3 | Релевантность для проекта |
-| 26 | evidence_strength | 0–3 | Сила доказательств |
-| 27 | notes | string | Заметки, ключевые цитаты, связи с другими записями |
+## Различие схем
 
-## Шкалы оценки
+Исходная карточка репозитория и входной CSV — две разные схемы, хотя в каждой по 27 полей. Совпадение количества столбцов не означает совместимость. Входной CSV нельзя называть заполненными карточками извлечения по шаблону репозитория.
 
-- **relevance_rating:** 0 — периферийная; 1 — вспомогательная; 2 — значимая; 3 — центральная для проекта.
-- **evidence_strength:** 0 — мнение/анекдотическое; 1 — одиночное корреляционное/пилотное; 2 — систематическое эмпирическое; 3 — метаанализ или серия репликаций.
+Исходный формат в templates/extraction-card.template.json сохранён для совместимости. Для новых полнотекстовых извлечений предлагается [схема v2](../templates/extraction-card.v2.template.json).
 
-## Форматы
+## Исходная схема (27 полей)
 
-- JSONL: `../templates/extraction-card.template.json` (по одному объекту на строку).
-- CSV: заголовок `../templates/bibliography-template.csv`.
+id; title; authors; year; venue; venue_type; doi_or_url; database; language; evidence_type; method; sample_or_corpus; n; population; agent_type; modality; interaction_duration; constructs_measured; personality_frameworks; perception_outcomes; key_findings; quantitative_results; limitations; topic_cluster; relevance_rating; evidence_strength; notes.
+
+Эта схема недостаточно нормализована: одно поле n не описывает несколько групп; строковые статистические результаты трудно проверять автоматически; не фиксируются data_origin, риск систематической ошибки, дата/источник проверки рецензирования и решение скрининга.
+
+## Схема v2
+
+Новая схема добавляет:
+- отдельные online-first и issue dates;
+- источник и дату проверки метаданных/рецензирования;
+- тип первичных данных: люди, LLM, симуляция, робот/устройство, смешанный, теория или неизвестно;
+- структуру выборок и экспериментальных групп;
+- исходы с измерением, временной точкой и статистикой;
+- риск смещения, обоснование и инструмент оценки;
+- решения скрининга и причины исключения;
+- reviewer_id, уверенность извлечения, URL полного текста, данных и кода, права повторного использования.
+
+## Правила миграции
+
+Каждое значение сохраняет исходную колонку, исходную строку и происхождение. Методология, выборка, результаты и ограничения из входной записи — подсказки для проверки по полному тексту, не автоматически подтверждённое извлечение. Поле «надёжность» нельзя переносить в evidence_strength без восстановления её шкалы. «Рекомендации» не становятся автоматически проектными принципами. Шаблонные фразы и пустые значения не считаются извлечёнными фактами.
