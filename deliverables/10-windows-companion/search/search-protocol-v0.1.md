@@ -40,6 +40,13 @@ Run each block separately. Preserve the exact submitted string, interface, field
 
 `("AI companion*" OR "social chatbot*" OR "companion chatbot*" OR "desktop assistant*" OR "conversational companion*") AND (longitudinal OR "long-term interaction" OR "role transition" OR proactive OR interruption OR "social presence") AND (trust OR sycophancy OR privacy OR boundary OR autonomy OR "affective alignment")`
 
+
+### Q-R5 — personality-adaptive agents and within-session social-role changes
+
+`("personality-adaptive conversational agent" OR "role-adaptive companion" OR "social role" OR "situational role switching" OR "within-session role change") AND ("persistent memory" OR "long-term memory" OR "conversation history" OR "epistemic independence" OR sycophancy OR truthfulness OR "belief update")`
+
+Use this block to retrieve prior design-science work (including PACA systems) that may not use current LLM or agent terminology. Do not discard non-LLM work at title/abstract stage if it directly discusses same-user role changes, relational continuity or memory. Code it separately as design guidance rather than equivalent empirical evidence.
+
 ## 3. Database adaptation
 
 The four blocks are conceptual master strings. Database-specific syntax must be recorded rather than silently assumed.
