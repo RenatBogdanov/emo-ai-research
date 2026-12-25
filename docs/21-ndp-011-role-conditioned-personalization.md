@@ -109,3 +109,10 @@ The still-open evaluation question is the downstream interaction: how same-user 
 Kilic, Weck & Kampik (NDP-S0046) explicitly propose a digital companion whose roles can be tailored, switched or merged, based on user/ expert elicitation and a formative prototype. Bickmore (NDP-S0045) separately demonstrates a persistent-memory relational agent used over two months in a fixed exercise-advisor role. TrawMem (NDP-S0044) adds task-oriented memory-role assignment, though its "roles" are not social identities.
 
 The remaining candidate question is not whether one can switch roles or keep relationship memory. It is whether a persistent LLM system can do both while preserving evidence-sensitive belief behavior and appropriately retrieving same-user memories across those functions. This has not been established as absent from the literature; it is a narrow intersection to verify.
+
+
+## v0.8 correction — LifeSide covers the broad lifelong-companion benchmark
+
+LifeSide (NDP-S0047) directly evaluates long-horizon AI companionship using 2,000 simulated personas, 24–36 month trajectories and 111,674 tasks across memory tracking, user understanding, privacy control and emotional companionship. It is a close benchmark prior art, so this track must not claim to provide a new general lifelong-companion evaluation.
+
+The potential extension is narrower: add explicit peer/advisor mode transitions and an evidence-sensitive agent-stance outcome to a long-horizon companion scenario, while separating this from memory utility, empathy and privacy. LifeSide's current task taxonomy does not explicitly contain those two endpoints; this is a statement about the checked paper taxonomy, not proof that no other study covers them. The paper uses simulated user worlds and an LLM judge with hidden-state access, so it is not a real-user longitudinal study.
