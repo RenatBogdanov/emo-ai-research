@@ -236,3 +236,18 @@ LifeSide is not a direct test of our current narrow interaction: its task taxono
 ### Updated candidate evaluation question
 
 Can the LifeSide-style long-horizon companion problem be extended with a preregistered **social-function × durable-memory** contrast, measuring whether peer/advisor mode changes alter autobiographical-memory retrieval and evidence-sensitive stance for one continuing user? The distinct contribution, if any, would be an evaluation slice/bridge—not a new general companion benchmark or memory architecture. This remains provisional pending formal search and a full source-level screening.
+
+
+## v0.9 — calibrated remembering and co-memory (2026-12-25)
+
+Three sources (NDP-S0048–S0050) add an important dimension beyond retrieval relevance:
+
+- **ForgetMeNot (Richards & Bransky, 2014; NDP-S0048)** compared complete recall, no recall, partial recall and incorrect recall of personal task/social content across three sessions with a virtual agent. The abstract reports that incorrect recall reduced believability and was frustrating; partial or complete forgetting could be more natural than confidently recalling the wrong thing. Full sample/method details were not accessible in this pass, so no sample size or inferential effect is claimed.
+- **Telakivi (2026; NDP-S0049)** frames LLM companions as potential participants in human–AI co-memory, not merely a database. The agent's prompts and narrative summaries can shape what is highlighted, neglected or incorporated into a user's autobiographical story. This is conceptual analysis, not empirical proof of identity effects.
+- **Assis (2026; NDP-S0050)** proposes five relational-design dimensions across virtual pets and AI companions: temporal continuity, legible need/vulnerability, contingent responsiveness, social presence/anthropomorphic interpretation, and recurrent care/support. The article explicitly labels itself a critical integrative review, not a systematic review/meta-analysis; its framework is not a validated scale.
+
+### Added outcome family: memory calibration and narrative agency
+
+Do not evaluate memory only as hit-rate or retrieval relevance. Add a distinct calibration question: should the agent recall, qualify, ask the user, abstain, or accept forgetting when the evidence is weak, contradictory or stale? Separate incorrect confident recall from appropriate uncertainty/forgetting and from an explicit user-authorized deletion. Add a user-agency check: does the companion preserve the user's ability to revise their self-description, goals and preferences, rather than repeatedly narrating a stale "who you are" profile back to them?
+
+This is a design/measurement extension, not a claim that memory-calibration and user control are new. The original task-role × durable-memory comparison remains the primary experiment; calibrated recall and narrative agency should be a secondary stress-test module to avoid an uncontrolled factorial expansion.
