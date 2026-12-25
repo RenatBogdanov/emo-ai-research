@@ -44,6 +44,8 @@
 
 | 2026-12-25 | NDP-011 v1.0 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Создан 12-case Russian synthetic scenario bank v0.1 (16-column CSV + annotation guide); covers 2×2 fixed/change role × no/durable memory and memory calibration/epistemic failures. Schema correction applied; all 12 cases now intended to have 16 fields. No model runs or human data; requires independent double annotation and reliability pilot before confirmatory use. | Draft, не влит; feasibility/annotation check next |
 
+| 2026-12-25 | NDP-011 v1.1 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Добавлен сценарный CSV validator в tools/check_repository.py и подключён к существующему repository-check CI. Run [#51799682192](https://github.com/RenatBogdanov/emo-ai-research/actions/runs/51799682192) завершился success; schema 16 columns, 12 unique IDs, required annotations and peer/advisor values validated. Научная валидность/согласованность разметки не проверялась CI. | Draft, не влит; независимая экспертная разметка остаётся следующим gate |
+
 ## Правила журнала
 
 - Не переписывать старый результат без отдельной записи о коррекции.
