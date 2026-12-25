@@ -116,3 +116,10 @@ The remaining candidate question is not whether one can switch roles or keep rel
 LifeSide (NDP-S0047) directly evaluates long-horizon AI companionship using 2,000 simulated personas, 24–36 month trajectories and 111,674 tasks across memory tracking, user understanding, privacy control and emotional companionship. It is a close benchmark prior art, so this track must not claim to provide a new general lifelong-companion evaluation.
 
 The potential extension is narrower: add explicit peer/advisor mode transitions and an evidence-sensitive agent-stance outcome to a long-horizon companion scenario, while separating this from memory utility, empathy and privacy. LifeSide's current task taxonomy does not explicitly contain those two endpoints; this is a statement about the checked paper taxonomy, not proof that no other study covers them. The paper uses simulated user worlds and an LLM judge with hidden-state access, so it is not a real-user longitudinal study.
+
+
+## v0.9 extension — memory calibration is not the same as memory retrieval
+
+ForgetMeNot (NDP-S0048) indicates that incorrect recall can be worse than acknowledging forgetting; Telakivi (NDP-S0049) argues that conversational memory is co-constructed and can influence personal narratives; Assis (NDP-S0050) offers a cross-domain relational-design framework while explicitly not claiming validated measurement. These works require an additional caution: a companion must not turn a past statement into a permanent definition of the user.
+
+The candidate evaluation should therefore add a secondary memory-calibration module: recall, qualify, ask, abstain, forget/revoke, with stale or contradictory autobiographical records. This is separate from the primary role-transition × durable-memory contrast and is not claimed as novel.
