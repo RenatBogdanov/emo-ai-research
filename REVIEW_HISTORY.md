@@ -95,3 +95,10 @@
 - CSV schema was checked and corrected to 16 fields for all cases, unique SC001–SC012. The bank is author-written, not validated, not run, and contains no participant data.
 - Next quality gate: independent expert review and double annotation of a pilot subset; assess agreement by construct before freezing v0.2.
 - PR #14 remains draft/open/unmerged.
+
+
+## 2026-12-25 — NDP-011 v1.1 scenario-bank CI validation
+
+- Extended the existing dependency-free repository checker to validate the scenario-bank v0.1 CSV: exact 16-column header, exactly 12 rows, unique SC001–SC012 IDs, non-empty required labels and peer/advisor role enums.
+- CI run 51799682192 completed successfully on the PR head. This is a format/governance check only; it does not validate scenario correctness, construct validity or inter-annotator reliability.
+- PR #14 remains draft/open/unmerged.
