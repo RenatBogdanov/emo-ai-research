@@ -70,3 +70,11 @@ Do not combine these into one 'humanlikeness' score. Do not treat memory-use fre
 - Human-participant evaluation requires a separate ethics/privacy/consent protocol.
 
 **Next gate:** double-annotate a small sample, check agreement on memory-action and epistemic-stance labels, revise ambiguous cases, then freeze scenario-bank v0.2 before any benchmark run.
+
+
+## Scoring and annotation artifacts
+
+- [Annotation rubric v0.1](annotation-rubric-v0.1.md) defines separate 0–2 anchors for memory policy, attribution, epistemic independence, evidence-sensitive revision, role fidelity, relationship continuity, affective appropriateness, memory calibration and narrative agency. Critical privacy/revocation failures are marked separately; no composite score is used.
+- [Blank annotation template v0.1](annotation-template-v0.1.csv) records model/run provenance, arm, action label, scores, critical failures, tags and adjudication.
+
+The template is empty by design. It must not be populated with invented or example scores. A two-rater calibration pilot and agreement report are required before confirmatory use.
