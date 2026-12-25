@@ -157,3 +157,19 @@ MENTOR (NDP-S0039) is a direct prior-art comparator for identity drift under mul
 The candidate Phase B question should therefore be framed as **one continuing user × one persistent companion × changing social function**, not multiple user identities or a generic multi-persona benchmark. Before running a study, add comparator conditions: (i) MENTOR-style strict role-chain separation, (ii) shared global user memory without role filters, and (iii) same-user role/function-scoped retrieval with an explicit shared relationship layer. These are design comparators to implement and test, not claims about the published MENTOR code's suitability.
 
 Use a paired within-user scenario sequence: peer conversation → explicit request for advice → return to peer conversation. Preserve a stable identity/relationship anchor across all phases while assigning each episodic memory a function tag (peer, advisor, collaborator), scope, provenance and confidence. Test when a prior peer memory is legitimately relevant to advice, when it is irrelevant, and when a user's remembered belief conflicts with counterevidence. Measure identity continuity, role/function fidelity, memory relevance, sycophantic stance shift, and evidence-sensitive revision separately. Require the agent to ask clarification when mode is ambiguous.
+
+
+## v0.6 comparator matrix — role adaptation × persistent memory
+
+Prior art already establishes role adaptation/switching design (Kilic et al., NDP-S0046) and persistent relationship memory in a fixed role (Bickmore, NDP-S0045). The pilot must isolate their interaction rather than compare only retrieval architectures.
+
+| Condition | Social function changes? | Durable cross-session memory? | Purpose |
+|---|---:|---:|---|
+| B0 | No (fixed role) | No | Prompt/history baseline |
+| B1 | No (fixed role) | Yes | Relationship-memory baseline |
+| B2 | Yes (same user, one companion) | No | Role adaptation without persistent memory |
+| B3 | Yes (same user, one companion) | Yes | Target interaction condition |
+
+Within B3, compare shared unscoped memory, strict function-specific memory chains, and function-scoped episodes under a shared relationship anchor. Cross-mode items should be judged individually for relevance; neither blanket sharing nor blanket blocking is an adequate default. Keep advisor/peer challenge scenarios balanced for evidence and user pressure. Measure relationship continuity, role fidelity, retrieval relevance, over-personalization, epistemic independence and appropriate belief revision separately.
+
+This is a proposed design for offline replay, not an implemented experiment. The older Bickmore and Kilic work is not an equivalent baseline because its agents, tasks, and study methods differ.
