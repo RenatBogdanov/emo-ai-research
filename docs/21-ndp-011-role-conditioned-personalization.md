@@ -95,3 +95,10 @@ A further literature pass prevents a broad claim about role switching or role-sc
 The defensible working distinction is not "an agent can switch roles" or "role-scoped memory is new". It is the interaction between **one continuing user**, **one persistent companion identity/relationship**, and **a changing social function** (e.g., peer ↔ advisor). That interaction may require different retrieval rules from MENTOR's separation of distinct users/personas. Whether this exact intersection has been evaluated already is unknown until formal database searches and screening are complete.
 
 The current Phase B should therefore be treated as an evaluation of relationship continuity, function fidelity and epistemic independence, not a proposed new general role-memory architecture. Compare strict role-chain isolation, shared user memory, and function-scoped episodic retrieval with a shared relationship layer. Keep collaborator exploratory until search and feasibility results support it.
+
+
+## v0.6 correction — same-session social role switching is prior art
+
+Ahmad et al. (NDP-S0043) explicitly support a user-selectable social-role principle (DP4). The authors' expert-evaluation discussion records a suggestion that the agent should change social role situationally, including within one session. Therefore neither user-selectable roles nor same-session role switching is a novel claim here. The paper remains design-science prior art; it does not test durable memory retrieval, epistemic stance stability or long-term relationship continuity during those changes.
+
+The still-open evaluation question is the downstream interaction: how same-user role changes affect which cross-session memories are retrieved and whether memory changes the agent's evidence-grounded stance. This is a candidate question pending formal retrieval, not a claim of absence.
