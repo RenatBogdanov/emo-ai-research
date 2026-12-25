@@ -87,10 +87,30 @@ def check_csv_templates() -> list[str]:
     return errors
 
 
+def check_license() -> list[str]:
+    errors: list[str] = []
+    path = ROOT / "LICENSE"
+    try:
+        text = path.read_text(encoding="utf-8")
+    except OSError as exc:
+        return [f"LICENSE: cannot read: {exc}"]
+
+    required_phrases = [
+        "MIT License",
+        "Copyright (c) 2026 Renat Bogdanov",
+        "Permission is hereby granted, free of charge",
+        'THE SOFTWARE IS PROVIDED "AS IS"',
+    ]
+    for phrase in required_phrases:
+        if phrase not in text:
+            errors.append(f"LICENSE: missing expected MIT text: {phrase}")
+    return errors
+
+
 def check_governance_files() -> list[str]:
     errors: list[str] = []
     required = [
-        "AGENTS.md", "CONTRIBUTING.md", "REVIEW.md", "LOG.md",
+        "LICENSE", "AGENTS.md", "CONTRIBUTING.md", "REVIEW.md", "LOG.md",
         "SOURCES.md", "REVIEW_HISTORY.md",
         ".github/pull_request_template.md",
         ".github/ISSUE_TEMPLATE/report.yml",
@@ -103,13 +123,13 @@ def check_governance_files() -> list[str]:
 
 
 def main() -> int:
-    errors = check_json_template() + check_csv_templates() + check_governance_files()
+    errors = check_license() + check_json_template() + check_csv_templates() + check_governance_files()
     if errors:
         print("Repository checks FAILED:")
         for error in errors:
             print(f"- {error}")
         return 1
-    print("Repository checks PASSED: JSON schema, CSV templates and governance files.")
+    print("Repository checks PASSED: MIT license, JSON schema, CSV templates and governance files.")
     return 0
 
 
