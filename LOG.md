@@ -46,6 +46,8 @@
 
 | 2026-12-25 | NDP-011 v1.1 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Добавлен сценарный CSV validator в tools/check_repository.py и подключён к существующему repository-check CI. Run [#51799682192](https://github.com/RenatBogdanov/emo-ai-research/actions/runs/51799682192) завершился success; schema 16 columns, 12 unique IDs, required annotations and peer/advisor values validated. Научная валидность/согласованность разметки не проверялась CI. | Draft, не влит; независимая экспертная разметка остаётся следующим gate |
 
+| 2026-12-25 | NDP-011 v1.2 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Добавлены annotation-rubric-v0.1.md и пустой annotation-template-v0.1.csv (27 колонок); исходы M1/M2/E1/E2/R1/R2/A1/M3/N1 и critical-failure flag разделены, composite score запрещён. Проверка header-only coding template добавлена к check_repository.py. Ни одного model output не размечено. | Draft, не влит; следующий gate — two-rater calibration and reliability pilot |
+
 ## Правила журнала
 
 - Не переписывать старый результат без отдельной записи о коррекции.
