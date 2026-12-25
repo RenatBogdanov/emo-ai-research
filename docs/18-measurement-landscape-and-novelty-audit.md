@@ -126,7 +126,55 @@
 5. Выбрать пилотный домен по доступности reproducible environment and ground truth; не пытаться валидировать все три профиля одним малым экспериментом.
 6. Только после пилота решать, нужна ли новая метрика/шкала или существующих инструментов достаточно.
 
-## 9. Ограничения этого документа
+
+
+## 10. Supplemental reconnaissance: direct counterexamples and a narrower novelty boundary
+
+**Supplemental search date:** 2026-12-25.  
+**Status:** targeted web-index/citation reconnaissance after protocol freeze, not a formal database search. The following items are added to the pre-screen seed set and must be excluded from database-search retrieval counts unless explicitly recorded as citation-chased/web-discovered.
+
+### 10.1 Developer/work agents: the gap is smaller than initially expected
+
+**Dialogue-SWE-Bench (King & Flanigan, 2026; arXiv:2606.13995)** directly evaluates coding agents through multi-turn dialogue over repository tasks, using a persona-grounded simulated user. It includes dialogue naturalness and coherence metrics, plus human ratings of 360 dialogues. The LLM judge achieved weighted Cohen's kappa 0.70 for naturalness and 0.51 for coherence against human ratings. The benchmark also validates the goal-oriented behaviour of its user simulator using human annotation of 120 dialogues. Crucially, the authors report no clear relationship between dialogue naturalness and task resolution rate: capability and naturalness are not interchangeable. Its main limitation is domain coverage inherited from SWE-Bench Verified, which is skewed toward Python repositories and a limited set of issue types. See [methods/results](https://arxiv.org/abs/2606.13995).
+
+**SWE-chat (Baumann et al., COLM 2026; DOI 10.52202/087202-0773)** provides real-world coding-agent traces rather than only curated benchmark tasks. The current proceedings snapshot reports 13,000 sessions, more than 138,000 user prompts and 893,000 tool calls; 49% of turns include corrections, failure reports or interruptions. The earlier arXiv v1 abstract reports smaller corpus counts (6,000 sessions; 63,000+ prompts; 355,000 tool calls; 44% pushback). These are two snapshots of an evolving corpus, not independent datasets. SWE-chat offers behavioural traces from real developer workflows, but the record is not itself a validated naturalness scale and does not provide a matched naturalness rating for every user turn/session. Coverage is limited to public/open-source repository activity; access, privacy and dataset terms require separate auditing before any data reuse.
+
+### 10.2 NPC/game agents: human/player outcomes are already studied
+
+**Poivet, Pelachaud & Auvray (2025; DOI 10.1109/TAFFC.2025.3590486)** report two experiments on NPC coherence/consistency and players' perceived intelligence/believability, combining questionnaires with behavioural and physiological measures. This directly contradicts any broad statement that player evaluation of NPC coherence/consistency has not been studied. Its transfer to generative LLM-NPCs is still uncertain because the study concerns controlled NPC design in a military-shooter context, not an open-ended LLM agent.
+
+**Symbolically Scaffolded Play (Figueiredo & Elumeze, 2025; arXiv:2510.25820)** combines a small player-centred usability study (N=10; about 30 minutes per condition) with a synthetic LLM-judge evaluation. It reports role-dependent trade-offs: constraints can stabilise a quest-giver but reduce improvisational believability for suspects. The authors explicitly caution that the small student sample, multiple comparisons and first-play-only design make the study formative rather than definitive.
+
+**Gholami & Yousefzadeh (CoG 2026; DOI 10.1109/CoG67430.2026.11778571)** compared two prompt-conditioned NPCs with 30 participants in a Unity escape-room task, collecting perceived intelligence, trust, believability, engagement and behavioural task logs. One character was rated higher in intelligence/believability, while the other was higher in trust, engagement and task success (26/30 vs 6/30). This is direct evidence that perceived intelligence/believability is not a sufficient proxy for user/player outcomes. However, conditions also differed in exit code, conversational policy and generation settings, so the contrast is confounded and cannot isolate one mechanism.
+
+**Quach (2025 master's thesis)** evaluated 32 dialogue samples from four LLMs with 50 participants across coherence, personality expression, engagement, tone appropriateness and overall quality. Human and AI ratings showed weak positive correlations. This is useful grey literature, not peer-reviewed evidence; it is also based on short sample dialogue, not extended play.
+
+**Sasaki et al. (Electronics 2026; DOI 10.3390/electronics15102030)** evaluated 32 OCEAN configurations across five scenarios and three models, with a human validation subset of 105 responses rated by 18 annotators. Most evaluation is automated/classification-based; human distinctions between stronger models are less clear. It measures personality cues in short generated dialogue, not in-game, longitudinal player experience.
+
+### 10.3 Persona, memory and the evaluation of evaluators
+
+**HEART-Bench (Peng et al., 2026; arXiv:2605.30058)** is a memory-grounded persona-consistency benchmark with 11 synthetic Big-Five characters, 1,000 autobiographical memories per character, 64 decision scenarios and 673 MCQs. Domain experts adjudicate candidate responses. On a matched 150-item subset, human annotators scored 80.8% vs 64.0% for the strongest model. It provides a meaningful synthetic criterion for memory-grounded persona decisions, but it is not a live user-agent conversation and does not validate downstream human experience.
+
+**PersonaEval (Zhou et al., COLM 2025; arXiv:2508.10014)** evaluates whether an LLM judge can identify who is speaking in context, a prerequisite for assessing role fidelity. In a controlled comparison with 20 volunteers, humans reached 90.8% while the best model was around 69%. The authors note hard-case curation bias associated with a Qwen-family confidence filter; the dataset is based on short dialogue context. This is evidence against assuming that LLM-as-judge scores are human-equivalent.
+
+### 10.4 Updated interpretation of the research gap
+
+The new evidence changes the candidate gap in four ways:
+
+1. **Dialogue naturalness in coding agents is already benchmarked.** We cannot claim that developer agents lack dialogue-naturalness evaluation. What remains unresolved is how well benchmark dialogue scores transfer to deployed human workflows and predict downstream outcomes.
+2. **Player experience and NPC consistency are already linked experimentally.** We cannot claim that perceived believability, coherence, player behaviour or physiological responses have not been studied. The narrower question is how these measurements compare with LLM-NPC-specific state, memory and action traces, and whether results generalise across roles and game contexts.
+3. **Persona/memory consistency has dedicated benchmarks.** We cannot claim that longitudinal persona-grounded decisions or memory-conditioned consistency are unmeasured. However, benchmark correctness on synthetic MCQs is not equivalent to perceived believability, successful dialogue, or sustained play.
+4. **Human-versus-LLM evaluator validity is a distinct measurement issue.** Agreement is construct- and task-specific: Dialogue-SWE-Bench reports stronger agreement for naturalness than coherence; PersonaEval shows weak role-identification performance for LLMs; NPC theses report weak correlations in sampled dialogue ratings. No universal judge-validity conclusion should be inferred from one result.
+
+**Revised candidate contribution:** a carefully delimited *cross-role validity and criterion-linkage map*, rather than a claim to invent a new naturalness framework. For each instrument/benchmark, determine which construct and unit it measures, whose judgement it represents, how its reliability/validity was tested, and whether it is linked to independent behavioural traces and downstream outcomes. The candidate gap is whether any common measurement core has demonstrated comparable meaning and criterion/predictive validity across developer agents, general assistants and game NPCs. This remains a question to test, not a finding that no such work exists.
+
+The strongest initial signal is not "there is no evaluation". It is that **many evaluations exist, but they measure different layers and are not interchangeable**: agent capability, interaction process, user perception, task outcome, player experience, and temporal persona/memory consistency. NDP-010 will test this claim with explicit coverage and validity evidence rather than assume it.
+
+### 10.5 Implication for the first empirical pilot
+
+Do not begin with a new universal scale or a single "human-likeness" score. If the evidence map confirms a cross-role criterion gap, a tractable first pilot could use the developer-agent profile because interaction transcripts, tool/action traces and task resolution can be logged. Its primary question should be whether dialogue-process indicators (clarification, correction uptake, context carry-over, handoff/repair) add predictive information about verified task outcome and user effort beyond subjective naturalness ratings. Such a pilot would require a separate protocol, sample-size plan, human-participant review where applicable, and a real-user or defensible reference criterion. The result would not automatically generalise to assistants or NPCs.
+
+## 11. Ограничения этого документа
 
 - Это targeted web-index reconnaissance на 2026-12-25, не завершённый systematic/scoping review.
 - Seed set заранее известен и не является результатом полного database search.
