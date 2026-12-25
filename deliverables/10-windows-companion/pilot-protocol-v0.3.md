@@ -138,3 +138,13 @@ Do not collapse affective alignment and epistemic independence into one score. D
 - No app has been installed or tested hands-on.
 - No live screen, audio, keyboard, file or activity data have been collected.
 - No human-participant study has begun.
+
+
+
+
+## v0.4 design note — confirmatory role contrast
+
+Following the additional prior-art check (NDP-S0035–S0038), use **peer ↔ advisor** as the initial confirmatory Phase B contrast. NDP-S0029 directly compares these roles; the current seed set does not provide an equally direct basis for treating collaborator as a co-primary confirmatory level. Include **collaborator** as an exploratory stress-test condition and report it separately.
+
+The memory outcomes must remain decomposed: irrelevant memory use, repetitive/over-attentive personalization, sycophantic stance shift, and role-scope/provenance violation. OP-Bench (NDP-S0035) directly covers the first three classes in a benchmark setting; role-transition-specific effects remain to be tested. This is a design amendment, not an empirical result or novelty claim.
+
