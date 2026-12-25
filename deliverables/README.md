@@ -12,4 +12,8 @@
 | 8 | Технические импликации | 08-technical-implications/ | 11 модулей как проектные гипотезы, не доказанные улучшения |
 | 9 | Критический обзор | 09-critical-review/ | 12 ограничений на выводы |
 
+## Управление исследованием
+
+Рабочие правила для людей и ИИ-агентов — [AGENTS.md](../AGENTS.md); процедура вклада — [CONTRIBUTING.md](../CONTRIBUTING.md); исследовательский цикл — [docs/13-research-governance.md](../docs/13-research-governance.md). Все PR проходят проверку по [REVIEW.md](../REVIEW.md), а ход работы фиксируется в LOG, SOURCES и REVIEW_HISTORY.
+
 Сводка входного архива: [deliverables/incoming-research-summary.md](incoming-research-summary.md). Подробный аудит: [docs/11-incoming-archive-audit.md](../docs/11-incoming-archive-audit.md).

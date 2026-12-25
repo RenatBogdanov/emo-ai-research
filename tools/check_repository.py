@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""Small, dependency-free checks for the Natural Digital Personality repository."""
+
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+EXPECTED_HEADERS = {
+    "templates/search-log.csv": [
+        "search_id", "database", "platform_or_interface_version",
+        "run_datetime_utc", "exact_query", "filters", "year_range",
+        "language", "records_found", "export_filename", "export_sha256",
+        "duplicates_removed", "records_after_dedup",
+        "title_abstract_screened", "full_text_assessed", "included",
+        "excluded", "exclusion_reasons", "reviewer_id", "protocol_version",
+        "notes",
+    ],
+    "templates/screening-log.csv": [
+        "source_record_id", "title", "doi_or_url", "metadata_status",
+        "metadata_check_source", "metadata_check_date",
+        "title_abstract_decision", "title_abstract_reason",
+        "full_text_status", "full_text_decision", "exclusion_reason",
+        "data_origin", "topic_clusters", "reviewer_primary",
+        "reviewer_secondary", "conflict_resolution",
+        "publication_version_linked_to", "notes",
+    ],
+    "templates/claim-evidence-matrix.csv": [
+        "claim_id", "claim_text", "claim_status", "source_record_ids",
+        "independent_data_clusters", "data_origin", "study_design",
+        "constructs", "outcomes", "result_direction", "effect_estimate",
+        "uncertainty", "risk_of_bias", "transferability_to_ai",
+        "limitations", "contradictions", "strongest_rival",
+        "next_decisive_test", "reviewed_by", "review_date",
+    ],
+}
+
+
+def check_json_template() -> list[str]:
+    errors: list[str] = []
+    path = ROOT / "templates/extraction-card.v2.template.json"
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        return [f"{path.relative_to(ROOT)}: invalid JSON: {exc}"]
+
+    required_groups = {
+        "bibliographic", "provenance", "study", "findings",
+        "risk_of_bias", "screening", "classification", "audit",
+    }
+    missing = required_groups.difference(data)
+    if data.get("schema_version") != "2.0":
+        errors.append("extraction-card.v2.template.json: schema_version must be 2.0")
+    if missing:
+        errors.append(
+            "extraction-card.v2.template.json: missing groups: "
+            + ", ".join(sorted(missing))
+        )
+    if data.get("study", {}).get("data_origin") != "unknown":
+        errors.append("extraction-card.v2.template.json: blank data_origin default must be unknown")
+    return errors
+
+
+def check_csv_templates() -> list[str]:
+    errors: list[str] = []
+    for relative_path, expected in EXPECTED_HEADERS.items():
+        path = ROOT / relative_path
+        try:
+            with path.open("r", encoding="utf-8-sig", newline="") as stream:
+                rows = list(csv.reader(stream))
+        except OSError as exc:
+            errors.append(f"{relative_path}: cannot read: {exc}")
+            continue
+        if not rows:
+            errors.append(f"{relative_path}: missing header row")
+            continue
+        if rows[0] != expected:
+            errors.append(f"{relative_path}: header does not match the declared schema")
+        if len(set(rows[0])) != len(rows[0]):
+            errors.append(f"{relative_path}: duplicate column names")
+        if len(rows) > 1:
+            errors.append(f"{relative_path}: template must contain a header only")
+    return errors
+
+
+def check_governance_files() -> list[str]:
+    errors: list[str] = []
+    required = [
+        "AGENTS.md", "CONTRIBUTING.md", "REVIEW.md", "LOG.md",
+        "SOURCES.md", "REVIEW_HISTORY.md",
+        ".github/pull_request_template.md",
+        ".github/ISSUE_TEMPLATE/report.yml",
+        "docs/13-research-governance.md",
+    ]
+    for item in required:
+        if not (ROOT / item).is_file():
+            errors.append(f"missing governance file: {item}")
+    return errors
+
+
+def main() -> int:
+    errors = check_json_template() + check_csv_templates() + check_governance_files()
+    if errors:
+        print("Repository checks FAILED:")
+        for error in errors:
+            print(f"- {error}")
+        return 1
+    print("Repository checks PASSED: JSON schema, CSV templates and governance files.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

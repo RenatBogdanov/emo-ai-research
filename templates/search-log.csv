@@ -1,0 +1,1 @@
+search_id,database,platform_or_interface_version,run_datetime_utc,exact_query,filters,year_range,language,records_found,export_filename,export_sha256,duplicates_removed,records_after_dedup,title_abstract_screened,full_text_assessed,included,excluded,exclusion_reasons,reviewer_id,protocol_version,notes
