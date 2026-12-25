@@ -102,3 +102,10 @@ The current Phase B should therefore be treated as an evaluation of relationship
 Ahmad et al. (NDP-S0043) explicitly support a user-selectable social-role principle (DP4). The authors' expert-evaluation discussion records a suggestion that the agent should change social role situationally, including within one session. Therefore neither user-selectable roles nor same-session role switching is a novel claim here. The paper remains design-science prior art; it does not test durable memory retrieval, epistemic stance stability or long-term relationship continuity during those changes.
 
 The still-open evaluation question is the downstream interaction: how same-user role changes affect which cross-session memories are retrieved and whether memory changes the agent's evidence-grounded stance. This is a candidate question pending formal retrieval, not a claim of absence.
+
+
+## v0.7 correction — prior work already contains both ingredients separately
+
+Kilic, Weck & Kampik (NDP-S0046) explicitly propose a digital companion whose roles can be tailored, switched or merged, based on user/ expert elicitation and a formative prototype. Bickmore (NDP-S0045) separately demonstrates a persistent-memory relational agent used over two months in a fixed exercise-advisor role. TrawMem (NDP-S0044) adds task-oriented memory-role assignment, though its "roles" are not social identities.
+
+The remaining candidate question is not whether one can switch roles or keep relationship memory. It is whether a persistent LLM system can do both while preserving evidence-sensitive belief behavior and appropriately retrieving same-user memories across those functions. This has not been established as absent from the literature; it is a narrow intersection to verify.
