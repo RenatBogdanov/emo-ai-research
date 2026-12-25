@@ -20,6 +20,7 @@
 | GOV-REF-002 | GitHub Docs — Classifying your repository with topics | [Official documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics) | Официальная документация платформы, не научный источник | Использована для проверки правил GitHub topics и метаданных About; сведения о платформе, не научные утверждения | Просмотрена 2026-12-25 |
 | GOV-REF-003 | GitHub Docs — Syntax for issue forms | [Official documentation](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms) | Официальная документация платформы, не научный источник | Использована для структуры YAML Issue Forms, типов полей и dropdown multiple | Просмотрена 2026-12-25 |
 | GOV-REF-004 | GitHub Docs — About READMEs | [Official documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) | Официальная документация платформы, не научный источник | Использована как справка по назначению README и contributor onboarding | Просмотрена 2026-12-25 |
+| GOV-REF-005 | SPDX License List — MIT License | [SPDX MIT](https://spdx.org/licenses/MIT.html) · [source text](https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt) | Стандартный текст permissive license, не научный источник | Использован исходный стандартный текст MIT; изменена только copyright line для репозитория. Не используется для переоформления прав на сторонние материалы. | Сверено 2026-12-25 |
 
 ## Научные источники NDP-008
 
@@ -62,6 +63,7 @@
 | 2026-12-25 | @RenatBogdanov · [#2](https://github.com/RenatBogdanov/emo-ai-research/pull/2) | Перенос редакторского процесса | GOV-REF-001 использован только как образец планов, журналов, реестра источников и ревью; научные данные из whales2human не использовались |
 | 2026-12-25 | @RenatBogdanov · [#4](https://github.com/RenatBogdanov/emo-ai-research/pull/4) | NDP-008: аудит внешней валидности длинных persona/memory benchmark-ов | NDP-S0001–NDP-S0014 и NDP-D0001–NDP-D0008; метаданные сверялись с proceedings/arXiv, ключевые страницы и релевантные passages просмотрены; полный текст REMP проверен, по остальным статус чтения отмечен в таблице; наборы не скачивались и participant-level data не получались |
 | 2026-12-25 | @RenatBogdanov · [#8](https://github.com/RenatBogdanov/emo-ai-research/pull/8) | README, русскоязычное сообщество, Code of Conduct и GitHub Issue Forms | GOV-REF-002–GOV-REF-004 использованы как справка по возможностям GitHub; новые научные публикации, датасеты и эмпирические утверждения не использовались |
+| 2026-12-25 | @RenatBogdanov · [#9](https://github.com/RenatBogdanov/emo-ai-research/pull/9) | Принятие стандартной MIT License | GOV-REF-005 использован как источник точного стандартного текста лицензии; новые научные публикации и наборы данных не использовались |
 
 ## Минимальная запись для новой публикации
 
