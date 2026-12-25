@@ -30,6 +30,7 @@
 - [Как вносить вклад](CONTRIBUTING.md)
 - [Исследовательский цикл и статусы доказательств](docs/13-research-governance.md)
 - [Стандарт ревью PR](REVIEW.md)
+- [Рекомендуемые серверные настройки GitHub](docs/14-github-settings.md)
 - [Журнал исследований](LOG.md)
 - [Реестр источников и прав](SOURCES.md)
 - [История решений](REVIEW_HISTORY.md)
