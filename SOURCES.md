@@ -64,6 +64,7 @@
 | 2026-12-25 | @RenatBogdanov · [#4](https://github.com/RenatBogdanov/emo-ai-research/pull/4) | NDP-008: аудит внешней валидности длинных persona/memory benchmark-ов | NDP-S0001–NDP-S0014 и NDP-D0001–NDP-D0008; метаданные сверялись с proceedings/arXiv, ключевые страницы и релевантные passages просмотрены; полный текст REMP проверен, по остальным статус чтения отмечен в таблице; наборы не скачивались и participant-level data не получались |
 | 2026-12-25 | @RenatBogdanov · [#8](https://github.com/RenatBogdanov/emo-ai-research/pull/8) | README, русскоязычное сообщество, Code of Conduct и GitHub Issue Forms | GOV-REF-002–GOV-REF-004 использованы как справка по возможностям GitHub; новые научные публикации, датасеты и эмпирические утверждения не использовались |
 | 2026-12-25 | @RenatBogdanov · [#9](https://github.com/RenatBogdanov/emo-ai-research/pull/9) | Принятие стандартной MIT License | GOV-REF-005 использован как источник точного стандартного текста лицензии; новые научные публикации и наборы данных не использовались |
+| 2026-12-25 | @RenatBogdanov · [#10](https://github.com/RenatBogdanov/emo-ai-research/pull/10) | Послеслияния синхронизация журналов | Новые внешние и научные источники не использовались; запись отражает фактический результат PR #9 |
 
 ## Минимальная запись для новой публикации
 
