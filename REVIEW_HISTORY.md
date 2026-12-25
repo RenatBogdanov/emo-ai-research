@@ -52,3 +52,11 @@
 - Proposed comparator design distinguishes multi-identity role-chain isolation, shared user memory, and role/function-scoped episodic retrieval with shared relationship anchor.
 - Formal database retrieval, exports, counts and screening remain unexecuted; no prototype, benchmark or human study is claimed.
 - PR #14 remains draft/open/unmerged.
+
+
+## 2026-12-25 — NDP-011 v0.6 PACA full-text correction
+
+- Rechecked Ahmad et al. (NDP-S0043), especially DP4 and the expert-evaluation discussion. The article already proposes user-selected social roles and records expert input supporting situational role switching, including within one session.
+- Removed any implication that dynamic peer/advisor role switching itself is novel. The candidate empirical issue is restricted to how such mode changes interact with durable cross-session memory retrieval and the agent's evidence-grounded epistemic stance.
+- Updated source appraisal, evidence map, role-conditioned synthesis, architecture note and search strategy (added Q-R5 for personality-adaptive CA / within-session role-change literature).
+- No formal database search/export or human study has been performed. PR #14 remains draft/open/unmerged.
