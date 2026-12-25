@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Предложить новое исследование
+    url: https://github.com/RenatBogdanov/emo-ai-research/pulls
+    about: Создайте draft PR с одним вопросом и предварительно зафиксированным планом.
+  - name: Правила исследования
+    url: https://github.com/RenatBogdanov/emo-ai-research/blob/main/AGENTS.md
+    about: Прочитайте критерии источников, доказательств и PR-ревью.

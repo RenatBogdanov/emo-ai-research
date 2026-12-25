@@ -1,0 +1,45 @@
+name: Сообщение, аудит или процесс
+description: Зафиксировать воспроизводимую ошибку, методологический вопрос или предлагаемое изменение процесса.
+title: "[REPORT]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Используйте issue для коррекции, аудита, вопроса или обсуждения процесса до начала работы.
+        Новое исследование лучше оформлять отдельным draft PR с предварительным планом.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Тип сообщения
+      options:
+        - Ошибка метаданных или источника
+        - Методологический / статистический аудит
+        - Противоречие в матрице или синтезе
+        - Данные, лицензия или этика
+        - Документация / процесс / инфраструктура
+        - Исследовательский вопрос
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Объект проверки
+      description: Source ID, Claim ID, PR, трек, путь и версия/commit.
+      placeholder: "P-0001 · NDP-002 · docs/..."
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Проверяемые сведения
+      description: Ссылка на первичный материал, DOI, страница/таблица/рисунок, команды, входы и счётчики.
+  - type: textarea
+    id: request
+    attributes:
+      label: Какое решение требуется
+      description: Исправление, проверка, обсуждение процесса или следующая проверка.
+    validations:
+      required: true
+  - type: textarea
+    id: related
+    attributes:
+      label: Связанная работа
+      description: Уже просмотренные issues, PR, LOG и документы.
