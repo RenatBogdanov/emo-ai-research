@@ -88,6 +88,18 @@
 
 *("measurement invariance" OR "cross-validation" OR "criterion validity" OR "external validity" OR "cross-domain transfer") AND ("AI agent" OR "conversational agent" OR "social agent" OR "human-AI interaction")*
 
+### Q5 — interactive coding-agent dialogue and real-world traces
+
+*("Dialogue SWE-Bench" OR "Dialogue-SWE-Bench" OR "SWE-chat" OR "coding agent interaction" OR "dialogue-driven coding agent" OR "AI pair programming") AND (naturalness OR coherence OR clarification OR repair OR collaboration OR user interaction OR "task success") AND (benchmark OR evaluation OR dataset OR validation OR longitudinal)*
+
+### Q6 — evaluator validity and human alignment
+
+*("LLM-as-a-judge" OR "LLM judge" OR "automated evaluator" OR "human alignment") AND (role-play OR persona OR conversational agent OR "human-AI interaction" OR dialogue) AND (human annotation OR agreement OR reliability OR validity OR "criterion validity")*
+
+### Q7 — NPC/player criterion outcomes
+
+*("LLM-based NPC" OR "generative NPC" OR "conversational game character" OR "non-player character") AND (believability OR consistency OR coherence OR trust OR engagement OR "player experience") AND (human study OR player study OR behavioral OR physiological OR task outcome OR validation)*
+
 ### Базы и дополнительные источники
 
 - Scopus
@@ -113,7 +125,7 @@
 6. Проводить пилотный screening с заранее оговорённой подвыборкой и сверкой критериев; если есть второй независимый reviewer, сохранять оба решения и reconciliation. Если второго независимого reviewer нет, явно указать single-reviewer limitation; LLM не засчитывается как независимый human reviewer.
 7. Не изменять критерии после знакомства с результатами молча. Любое post-hoc изменение датировать, обосновать и сохранить исходную версию.
 
-**Seed set из NDP-010 reconnaissance уже просмотрен до фиксации database-search protocol.** Эти записи маркируются seed_previously_seen, они не считаются независимой проверкой поиска и не включаются в retrieval counts. Их можно использовать для настройки extraction form и проверки того, обнаруживает ли будущая стратегия уже известные ключевые работы.
+**Seed set и supplementary web-discovery:** первичная разведка до фиксации протокола уже охватила источники NDP-S0028–NDP-S0037. После фиксации протокола дополнительный web-index/citation reconnaissance выявил ещё NDP-S0038–NDP-S0046. Все эти записи маркируются `seed_previously_seen` или `web_discovered_pre_database_search`; их нельзя включать в database retrieval counts и нельзя использовать как подтверждение полноты поисковой стратегии. При формальном поиске нужно отдельно записать, если эти же публикации были вновь обнаружены в базе, и затем дедуплицировать, сохраняя источник первого обнаружения. Эти материалы могут использоваться для настройки extraction form и проверки того, обнаруживает ли будущая стратегия уже известные работы.
 
 ## 8. Поля извлечения
 
@@ -224,6 +236,6 @@ The immediate output is a measurement landscape and gap report, not a new scale,
 
 ## 13. Protocol deviations and current status
 
-This protocol was written after an initial web-index reconnaissance on 2026-12-25. ASAQ, CI-Tex, HADQ, T1-Bench, Long-term Measurements, the 2026 coding-assistant studies and the December 2026 NPC study were already seen before protocol freeze. The known items are designated as a seed set and excluded from new-search counts. Database-specific searching, hit counts, deduplication and full screening have **not yet been completed**.
+This protocol was written after initial web-index reconnaissance on 2026-12-25. Sources NDP-S0028–NDP-S0037 were viewed before protocol freeze. A supplemental web-index/citation reconnaissance after protocol freeze identified NDP-S0038–NDP-S0046. These are all marked as pre-viewed/web-discovered seed items and excluded from formal database retrieval counts unless recorded as independently retrieved and deduplicated in a database search. Database-specific searching, hit counts, deduplication and full screening have **not yet been completed**.
 
 No human participants were recruited; no user data were collected; no experiment was run.
