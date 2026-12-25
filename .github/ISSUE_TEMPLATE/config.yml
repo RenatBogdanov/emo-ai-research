@@ -1,8 +1,14 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Как присоединиться к сообществу
+    url: https://github.com/RenatBogdanov/emo-ai-research/blob/main/COMMUNITY.md
+    about: Русский — основной язык; здесь описано, как начать с небольшого вклада.
   - name: Предложить новое исследование
-    url: https://github.com/RenatBogdanov/emo-ai-research/pulls
-    about: Создайте draft PR с одним вопросом и предварительно зафиксированным планом.
-  - name: Правила исследования
+    url: https://github.com/RenatBogdanov/emo-ai-research/issues/new?template=research-proposal.yml
+    about: Сформулируйте один проверяемый исследовательский вопрос.
+  - name: Проверить статью или бенчмарк
+    url: https://github.com/RenatBogdanov/emo-ai-research/issues/new?template=source-assessment.yml
+    about: Помогите проверить первоисточник, данные и ограничения.
+  - name: Правила доказательств
     url: https://github.com/RenatBogdanov/emo-ai-research/blob/main/AGENTS.md
-    about: Прочитайте критерии источников, доказательств и PR-ревью.
+    about: Критерии источников, доказательств, прав и PR-ревью.

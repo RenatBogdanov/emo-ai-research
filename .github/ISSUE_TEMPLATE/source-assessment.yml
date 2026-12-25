@@ -1,0 +1,89 @@
+name: Оценить статью, бенчмарк или набор данных
+description: Проверить первоисточник, тип данных, релевантность и ограничения.
+title: "[SOURCE]: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Одна запись не подтверждает большой научный вывод. Укажите, что именно проверяли: метаданные, аннотацию или полный текст. Не добавляйте закрытые материалы.
+  - type: input
+    id: source_url
+    attributes:
+      label: DOI или URL первоисточника
+      placeholder: "https://doi.org/..."
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Название работы / бенчмарка
+    validations:
+      required: true
+  - type: input
+    id: authors_year
+    attributes:
+      label: Авторы, организация и год
+  - type: dropdown
+    id: type
+    attributes:
+      label: Тип материала
+      options:
+        - Рецензируемая журнальная статья
+        - Конференционная публикация
+        - Препринт
+        - Систематический обзор / метаанализ
+        - Бенчмарк или датасет
+        - Технический отчёт / индустриальная публикация
+        - Теоретическая работа / позиционная статья
+        - Другое / неизвестно
+    validations:
+      required: true
+  - type: dropdown
+    id: full_text
+    attributes:
+      label: Какой уровень проверки выполнен
+      options:
+        - Проверены только библиографические метаданные
+        - Прочитана аннотация
+        - Прочитан доступный полный текст
+        - Прочитан полный текст и проверены таблицы / приложения
+        - Источник пока не проверен
+    validations:
+      required: true
+  - type: dropdown
+    id: data_origin
+    attributes:
+      label: Происхождение первичных данных
+      options:
+        - Участники-люди
+        - ИИ / LLM-агенты
+        - Синтетические данные или симуляция
+        - Роботы / воплощённые системы
+        - Смешанные данные
+        - Теория / концептуальная работа
+        - Неизвестно
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Какое утверждение или вопрос источник может информировать
+      description: Не пересказывайте всю статью. Укажите конкретный конструкт, результат или исследовательскую задачу.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Дизайн, выборка и измерения
+      description: Что известно о задачах, участниках, условиях и исходах? Укажите знаменатели, если они доступны.
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Ограничения и риск смещения
+      description: Что может ослабить вывод или ограничить перенос на другие системы и контексты?
+  - type: textarea
+    id: rights
+    attributes:
+      label: Права и доступ
+      description: Есть ли лицензия, доступность датасета и ограничения на повторное использование?
