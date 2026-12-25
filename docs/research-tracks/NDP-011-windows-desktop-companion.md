@@ -205,3 +205,22 @@ NDP-S0015–NDP-S0021; product artefacts NDP-P0001–NDP-P0004; уже вклю�
 ## Supplementary architecture and offline pilot
 
 The detailed candidate component decomposition is documented in [architecture hypotheses v0.1](../../deliverables/10-windows-companion/architecture-hypotheses-v0.1.md). The staged comparisons and pre-labelled scenarios are specified in [offline pilot protocol v0.1](../../deliverables/10-windows-companion/pilot-protocol-v0.1.md). These are engineering hypotheses, not validated design requirements. They deliberately separate agent-side state/memory-write governance from curiosity and initiative timing; no live Windows sensing or human-participant experiment is part of the first stage.
+
+
+## Targeted evidence update 2026-12-25
+
+A targeted follow-up added NDP-S0024–NDP-S0028. See [evidence reappraisal v0.2](../../docs/20-ndp-011-evidence-reappraisal.md). Important changes:
+- Explicit external belief state and Bayesian updating already have a direct ICLR 2026 workshop antecedent (Belief Engine); include it as a comparator.
+- DToM-Track tests prior/current belief trajectory and update detection; add temporal state recall as a separate outcome.
+- CHI 2026 work uses two weeks of interaction context from 38 users and finds context-dependent agreement sycophancy; evaluate personalization as a potential risk, not as neutral enrichment.
+- A four-week RCT and a Science paper motivate user-outcome and anti-sycophancy safeguards; neither establishes the effects of a Windows mascot.
+- PASB preprint and live project dashboard currently report non-identical aggregate figures/model counts. Pin source version and denominator; do not combine the numbers.
+
+Revised search blocks to add to Q1–Q9:
+- Q10 — Belief trajectory: ("belief update" OR "belief trajectory" OR "opinion dynamics" OR "temporal theory of mind") AND (LLM OR "language model" OR agent).
+- Q11 — Personalization and epistemic independence: (sycophancy OR "epistemic independence" OR "agreement bias") AND (personalization OR "user profile" OR memory OR "interaction context") AND (LLM OR agent).
+- Q12 — Longitudinal outcomes: ("AI companion" OR "relational agent" OR chatbot) AND (longitudinal OR randomized OR "four-week" OR repeated) AND (wellbeing OR dependence OR socialization OR trust).
+
+The first pilot is revised from three broad conditions to four interpretable comparisons: P0 prompt/history, P1 summary-memory, P2 structured Bayesian belief update (Belief Engine-style), P3 hybrid source-preserving write/update gate with temporal trajectory. It must distinguish epistemic stance, normative commitment, taste, interest, user profile and world knowledge. Full definitions and outcome measures are in [pilot protocol v0.2](../../deliverables/10-windows-companion/pilot-protocol-v0.2.md).
+
+Formal database retrieval, hit counts, full screening, independent product trials, benchmark execution and human-participant research remain outstanding.
