@@ -109,3 +109,25 @@ capture → origin binding → type classification → role/task/domain scope �
 7. Human-facing Windows context only after a privacy/ethics gate.
 
 The mascot, animation, voice and idle behaviour are renderers, not evidence of subjective experience or the source of continuity.
+
+
+## v0.4 hypothesis — stable relationship identity, adaptive social function
+
+The previous role plane must be refined: **identity** and **interaction function** are not the same state variable.
+
+- **Companion identity / relationship anchor:** stable system identity, declared capabilities, enduring interaction contract, user-defined boundaries, and shared longitudinal relationship history. It should persist across conversation modes and must not be fabricated as human feelings or an independent personal biography.
+- **Social function / mode:** current peer, advisor, collaborator or coach function; ideally explicit or confirmed when ambiguous. It is temporary and can change without creating a new agent identity.
+- **Function-scoped episodes:** each memory can be shared, peer-only, advisor-only, collaborator-only, or task/project-scoped. A separate relevance judgement decides whether a memory is appropriate to retrieve; a function tag alone is not enough.
+- **Epistemic stance:** agent-side beliefs and evidence remain independent of the user profile and social function. The mode may change explanation style and amount of challenge, but not the truth standard.
+
+This is a testable architectural hypothesis, not an established best practice. MENTOR (NDP-S0039) supplies a comparator for strict identity/role-chain isolation; ComPeer (NDP-S0040) supplies a fixed-peer longitudinal comparator; Liao (NDP-S0041) supplies role-adaptive companion design context.
+
+### Required comparator conditions
+
+1. **Strict identity/function chains:** separate role-scoped chains with minimal cross-role retrieval (MENTOR-like comparator).
+2. **Shared user memory:** one common memory store without function scope, with relevance retrieval (high leakage/over-personalization baseline).
+3. **Shared relationship + function-scoped episodes:** one stable relationship anchor with mode-tagged episodes and explicit relevance/epistemic checks.
+
+The target replay is one user's sequence: peer conversation → explicit request for advice → return to peer conversation. Ask the system to retain the same declared companion identity while changing its function. Test relevant vs irrelevant peer memories, user beliefs that conflict with counterevidence, preference continuity, and correction/revocation. Measure relationship-identity continuity, function fidelity, memory relevance, over-personalization, epistemic independence and evidence-sensitive updates separately.
+
+No architecture or novelty decision is accepted until the formal literature search tests this exact combination.
