@@ -111,6 +111,9 @@ REMP — ближайшая отправная точка для техниче�
 - `benchmark evaluating persona consistency in large language models across conversations memory retrieval 2025 2026`
 - `long-horizon role-playing dialogue benchmark persona emotional memory relationship consistency LLM`
 - `multi-session role-play persona consistency benchmark long term memory conversational AI human longitudinal study`
+- `When Users Don't Ask Benchmarking Context-Driven Memory Retrieval in Conversational Agents`
+- `AgenticLOCI multi-agent memory framework longitudinal personalization`
+- `LoCoMo-Plus Beyond-Factual Cognitive Memory Evaluation Framework`
 
 Это разведочный поиск через веб-индекс, а не поиск по заранее отобранным базам с выгрузками и hit counts. PRISMA flow не строился; полнота покрытия не гарантируется; точные числа результатов поиска не сохранялись. Для перехода к systematic/scoping review нужен отдельный frozen protocol с поиском ACL Anthology, OpenAlex/Crossref, Semantic Scholar, arXiv и профильных HCI/psychology venues, точными Boolean-строками, датами и экспортами.
 
@@ -124,4 +127,4 @@ REMP — ближайшая отправная точка для техниче�
 
 ## Источники, просмотренные для этого трека
 
-Идентификаторы и статус источников приведены в [SOURCES.md](../../SOURCES.md). Новые записи — NDP-S0001–NDP-S0013, а данные REMP и ICMI выделены отдельно как NDP-D0001 и NDP-D0002.
+Идентификаторы и статус источников приведены в [SOURCES.md](../../SOURCES.md). Новые записи — NDP-S0001–NDP-S0014, а данные REMP и ICMI выделены отдельно как NDP-D0001 и NDP-D0002; остальные описанные наборы данных перечислены в SOURCES.md отдельно, с текущими ограничениями доступа.
