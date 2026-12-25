@@ -138,3 +138,10 @@ No architecture or novelty decision is accepted until the formal literature sear
 Ahmad et al. (NDP-S0043) already recommend selectable social roles and report expert input supporting situational role changes within one session. Liao (NDP-S0041) also proposes role-adaptive companion functions. The architecture hypothesis must not claim dynamic peer/advisor switching as novel.
 
 The testable engineering question is narrower: can one durable memory substrate maintain a stable relationship identity while applying function-sensitive retrieval and preserving evidence-based agent beliefs when the same user's companion changes from peer to advisor and back? Compare shared memory, strict isolated role chains and scoped episodic retrieval with a shared relationship layer. The system must be allowed to retrieve cross-mode memory when genuinely relevant; blanket blocking could discard helpful context. Role tags are eligibility metadata, not proof of relevance or truth.
+
+
+## v0.6 comparator implications — two independently established capabilities
+
+Bickmore (NDP-S0045) is a historical comparator for durable conversational memory and relationship continuity in a fixed-role relational agent. Kilic et al. (NDP-S0046) are a comparator for companion role adaptation, switching and merging, but their work is formative design/requirements elicitation. TrawMem (NDP-S0044) is a comparator for task-dependent roles of memory items, not social roles. Together these sources show that the architecture should not claim any of these capabilities as novel.
+
+The relevant test is an *interaction* experiment with matched scenarios and a stable user identity: (i) role changes but no durable memory, (ii) durable memory with fixed function, and (iii) role changes plus durable memory under three retrieval policies. Evaluate whether memory improves continuity without driving irrelevant personalization or unwarranted shifts in the agent's beliefs. The design must permit evidence-relevant use of cross-mode memory rather than treating all cross-mode retrieval as leakage.
