@@ -1,0 +1,80 @@
+{
+  "schema_version": "2.0",
+  "record_id": "",
+  "source_record_id": "",
+  "bibliographic": {
+    "title": "",
+    "authors": [],
+    "publication_year": null,
+    "online_first_date": null,
+    "issue_date": null,
+    "venue": "",
+    "publication_type": "",
+    "peer_review_status": "unknown",
+    "peer_review_verification_source": "",
+    "peer_review_verification_date": null,
+    "doi": "",
+    "canonical_url": "",
+    "language": ""
+  },
+  "provenance": {
+    "discovered_in": [],
+    "source_metadata_url": "",
+    "metadata_verified_by": "",
+    "metadata_verified_at": null,
+    "full_text_status": "not_checked",
+    "full_text_url": "",
+    "data_url": "",
+    "code_url": "",
+    "license_or_reuse_terms": ""
+  },
+  "study": {
+    "evidence_type": "",
+    "data_origin": "unknown",
+    "design": "",
+    "population_or_system": "",
+    "arms": [],
+    "interaction_modality": [],
+    "interaction_duration": "",
+    "constructs": [],
+    "outcomes": [],
+    "preregistration_url": "",
+    "ethics_approval_reported": null
+  },
+  "findings": {
+    "summary": "",
+    "limitations_reported_by_authors": "",
+    "limitations_identified_by_reviewer": "",
+    "contradictions_or_null_results": "",
+    "interpretation_boundary": ""
+  },
+  "risk_of_bias": {
+    "tool_or_framework": "",
+    "domain_ratings": [],
+    "overall_rating": "not_assessed",
+    "rationale": ""
+  },
+  "screening": {
+    "title_abstract_decision": "not_screened",
+    "full_text_decision": "not_screened",
+    "exclusion_reason": "",
+    "reviewer_ids": [],
+    "second_review_completed": false,
+    "conflict_resolution": ""
+  },
+  "classification": {
+    "topic_clusters": [],
+    "design_relevance_rating": null,
+    "transferability_to_ai_agents": "unknown",
+    "relevance_rationale": "",
+    "confidence_in_extraction": "low"
+  },
+  "audit": {
+    "extracted_by": "",
+    "extracted_at": null,
+    "checked_by": "",
+    "checked_at": null,
+    "source_file_sha256": "",
+    "notes": ""
+  }
+}
