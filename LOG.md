@@ -48,6 +48,8 @@
 
 | 2026-12-25 | NDP-011 v1.2 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Добавлены annotation-rubric-v0.1.md и пустой annotation-template-v0.1.csv (27 колонок); исходы M1/M2/E1/E2/R1/R2/A1/M3/N1 и critical-failure flag разделены, composite score запрещён. Проверка header-only coding template добавлена к check_repository.py. Ни одного model output не размечено. | Draft, не влит; следующий gate — two-rater calibration and reliability pilot |
 
+| 2026-12-25 | NDP-011 v1.3 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | CI run [#51799924594](https://github.com/RenatBogdanov/emo-ai-research/actions/runs/51799924594) успешно проверил точную header-only 27-column annotation template; run #51799682192 отдельно проверил scenario-bank schema. Оба — структурные проверки, не валидация научной разметки. | Draft, не влит; independent double annotation remains pending |
+
 ## Правила журнала
 
 - Не переписывать старый результат без отдельной записи о коррекции.
