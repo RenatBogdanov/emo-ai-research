@@ -111,6 +111,8 @@
 | NDP-D0008 | NDP-S0012 | LOCOMO-CONV supportive-memory annotations derived from LoCoMo | Paper states annotations are released; separate data license/redistribution conditions not yet checked. Not downloaded. |
 
 
+| NDP-D0009 | NDP-S0047 | LifeSide benchmark personas, 24–36 month event trajectories and 111,674 evaluation tasks | Paper links source code at [yuqian2003/LifeSide](https://github.com/yuqian2003/LifeSide); benchmark/data redistribution terms not independently verified. Only first 100 profiles were used for the paper's baseline runs because of API budget/rate limits. No dataset downloaded; do not reuse until code/data terms are checked. |
+
 ## Журнал использования по PR
 
 Каждый содержательный PR добавляет строку. Если научные публикации/данные не использовались, так и указывать; не создавать фиктивные Source IDs.
