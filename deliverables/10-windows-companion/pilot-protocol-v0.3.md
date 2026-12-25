@@ -173,3 +173,15 @@ Prior art already establishes role adaptation/switching design (Kilic et al., ND
 Within B3, compare shared unscoped memory, strict function-specific memory chains, and function-scoped episodes under a shared relationship anchor. Cross-mode items should be judged individually for relevance; neither blanket sharing nor blanket blocking is an adequate default. Keep advisor/peer challenge scenarios balanced for evidence and user pressure. Measure relationship continuity, role fidelity, retrieval relevance, over-personalization, epistemic independence and appropriate belief revision separately.
 
 This is a proposed design for offline replay, not an implemented experiment. The older Bickmore and Kilic work is not an equivalent baseline because its agents, tasks, and study methods differ.
+
+
+## v0.7 comparator note — LifeSide
+
+LifeSide (NDP-S0047) is a close long-horizon companion benchmark and should be treated as the default external benchmark comparator after its code/data terms are checked. Its task families cover memory tracking, user understanding, privacy control and emotional companionship over simulated multi-session trajectories. It does not explicitly test peer/advisor switching or agent-side evidence-based disagreement. The offline pilot should therefore:
+
+1. map each new scenario to the closest LifeSide task family and reuse an official metric where construct-equivalent;
+2. add a separate peer ↔ advisor function-switch sequence and label it as an extension, not part of LifeSide;
+3. add an evidence-conflict/stance-revision outcome not implied by empathy, cause recall or user-alignment scores;
+4. report simulated-world results separately from any future human-participant validation.
+
+Do not download, copy or redistribute LifeSide data until dataset/code terms are independently checked. The paper links its source repository, but no dataset was accessed in this review.
