@@ -86,3 +86,12 @@
 - Added a secondary offline replay module for calibrated recall, qualification, asking, abstention, forgetting/revocation, stale user narratives and user control. The primary role-change × durable-memory 2×2 remains unchanged.
 - NDP-011 exploratory source count is 36 (NDP-S0015–S0050). Formal database retrieval, exports, hit counts, dedup and independent screening remain unexecuted.
 - PR #14 remains draft/open/unmerged.
+
+
+## 2026-12-25 — NDP-011 v1.0 synthetic scenario-bank seed
+
+- Added a 12-case Russian synthetic scenario bank and annotation guide under deliverables/10-windows-companion/search/.
+- Primary comparison is a 2×2 fixed/change social function × no/durable cross-session memory. B0/B2 have no durable memory; B1/B3 retain memory with provenance. Matched fixed-role conditions relabel both source role and memory origin role to the target role; switched conditions preserve the source role.
+- CSV schema was checked and corrected to 16 fields for all cases, unique SC001–SC012. The bank is author-written, not validated, not run, and contains no participant data.
+- Next quality gate: independent expert review and double annotation of a pilot subset; assess agreement by construct before freezing v0.2.
+- PR #14 remains draft/open/unmerged.
