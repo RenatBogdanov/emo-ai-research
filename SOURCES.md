@@ -96,6 +96,7 @@
 | 2026-12-25 | @RenatBogdanov · [#10](https://github.com/RenatBogdanov/emo-ai-research/pull/10) | Послеслияния синхронизация журналов | Новые внешние и научные источники не использовались; запись отражает фактический результат PR #9 |
 | 2026-12-25 | @RenatBogdanov · [NDP-010 / Issue #11](https://github.com/RenatBogdanov/emo-ai-research/issues/11) | Первичный mapping валидированных шкал, interaction measures и benchmark transfer | NDP-S0028–NDP-S0037; seed set предварительно просмотрен в web-index reconnaissance; новые базы ещё не систематически искались, полное извлечение/скрининг не завершены |
 | 2026-12-25 | @RenatBogdanov · [NDP-010 / Issue #11](https://github.com/RenatBogdanov/emo-ai-research/issues/11) | Расширенный mapping dialogue coding agents, LLM evaluators, NPC/player measures and personality/memory benchmarks | NDP-S0038–NDP-S0046; source versions and evaluation methods inspected at varying depth as recorded above; this remains seed/prior-viewed reconnaissance, not database retrieval or completed full-text screening |
+| 2026-12-25 | @RenatBogdanov · [NDP-010 / PR #12](https://github.com/RenatBogdanov/emo-ai-research/pull/12) | Первый pilot extraction в evidence matrix (12 записей / 38 полей) | NDP-S0028, NDP-S0030, NDP-S0029, NDP-S0041, NDP-S0042, NDP-S0040, NDP-S0043, NDP-S0044, NDP-S0038, NDP-S0039, NDP-S0045, NDP-S0046; значения помечены по уровню проверки и не образуют систематический синтез |
 
 ## Минимальная запись для новой публикации
 
