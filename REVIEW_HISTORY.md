@@ -6,6 +6,8 @@
 
 - **2026-12-25 · [PR #2](https://github.com/RenatBogdanov/emo-ai-research/pull/2).** Рассмотрен governance diff: исследовательские правила, роли стюарда, source ledger, тройной журнал, PR/issue templates, schema templates и CI-проверка. Методологические практики whales2human перенесены как workflow, а не как научные данные или содержание по цифровой личности. Научный вывод не изменился; шкала progress проекта не добавлялась. Блокирующая настройка: GitHub сообщает, что main не защищён; доступная интеграция не позволяет изменять branch protection/rulesets. PR проверен по JSON/CSV-схемам и ссылочной структуре до финального review head SHA.
 
+- **2026-12-25 · [PR #4](https://github.com/RenatBogdanov/emo-ai-research/pull/4).** Предварительное рецензирование NDP-008; содержательная ревизия зафиксирована на head `e09fb4ca52fa7a4f3ad9d1e6f9d711204dd1a950`. Широкий тезис об отсутствии интегрированного benchmark-а отозван: REMP уже охватывает persona, emotion, memory и relational continuity на long-horizon fictional role-play. Ниша сужена до внешней/критериальной валидности между synthetic role-play, contextual memory use, preference updates и повторными human outcomes. Зарегистрированы 14 публикаций и 8 наборов данных/прав; данные не копировались. Ограничения: exploratory web-index scan, без PRISMA/полных поисковых выгрузок и без систематического full-text screening всех работ; научный вывод остаётся предварительным. Решение стюарда: принять документальный пакет при успешном CI; новых экспериментов с участниками не проводилось.
+
 ## Правила ведения
 
 - Добавлять новую датированную запись на каждый слитый PR.

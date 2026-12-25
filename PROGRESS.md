@@ -25,3 +25,14 @@
 ## Обязательные операционные журналы
 
 Каждая содержательная PR-ревизия отражается в [LOG.md](LOG.md), [SOURCES.md](SOURCES.md) и [REVIEW_HISTORY.md](REVIEW_HISTORY.md). Изменение научного вывода — основание обновить PROGRESS и соответствующий deliverable; косметическое изменение не должно менять статус этапов.
+
+
+## Отдельный исследовательский трек NDP-008
+
+[Issue #3](https://github.com/RenatBogdanov/emo-ai-research/issues/3) · [Карта benchmark-ов и аудит переносимости](docs/research-tracks/NDP-008-benchmark-transfer-audit.md)
+
+- Проведён exploratory scan по 14 публикациям/работам; это не PRISMA review и не подтверждение полноты поиска.
+- Найдены опубликованные в 2026 году REMP и LOCOMO-CONV; также изучены AgenticLOCI и LoCoMo-Plus. Широкий тезис «нет benchmark-а с persona + emotion + memory + relationship» снят.
+- Предварительная ниша сужена до внешней/критериальной валидности: насколько synthetic role-play, in-situ memory, preference update и реальные человеческие outcomes можно связать на одной системе и одних заранее определённых метриках.
+- Отдельно зарегистрированы права на REMP и ICMI data; никакие внешние наборы или пользовательские данные не копировались в репозиторий.
+- Следующий этап: расширить воспроизводимый поиск и полнотекстовый скрининг; затем, при соблюдении лицензий, воспроизвести технические benchmark baseline-и. Human-subject research отложен до отдельной этической процедуры.
