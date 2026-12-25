@@ -22,7 +22,7 @@ CSV и JSONL содержат по 1 550 записей P-0001…P-1550; стр�
 
 ### Пример ложноположительного тематического включения
 
-P-0001 «The Child and His Mother» отнесён к привязанности по формулировке заголовка. По каталогу издателя это глава биографической книги об Огюсте Конте, а не эмпирическое исследование привязанности. См. [Routledge](https://www.routledge.com/A-General-View-of-Positivism/Montgomery/p/book/9781032907482) и [Google Books](https://books.google.com/books/about/Auguste_Comte.html?id=et5PEQAAQBAJ). Наличие DOI не гарантирует тематической релевантности.
+P-0001 «The Child and His Mother» отнесён к привязанности по формулировке заголовка. По каталогу издателя это глава биографической книги об Огюсте Конте, а не эмпирическое исследование привязанности. См. [Routledge](https://www.routledge.com/Auguste-Comte-Thinker-and-Lover/Style/p/book/9781032907475) и [Google Books](https://books.google.com/books/about/Auguste_Comte.html?id=et5PEQAAQBAJ). Наличие DOI не гарантирует тематической релевантности.
 
 ## 2. Матрица доказательств
 
