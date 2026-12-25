@@ -1,0 +1,111 @@
+# Architecture hypotheses v0.3 — role-aware personalization with separate state and authority planes
+
+**Status:** revised research hypothesis after targeted literature reappraisal; not validated engineering guidance.  
+**Predecessors:** v0.1 and v0.2 are preserved as the initial concept and typed-state proposal.
+
+## 1. Design correction
+
+The system must not treat “personalization” as a single instruction to adapt to the user. Evidence suggests affective adaptation and epistemic agreement can move differently, and the epistemic effect can depend on whether the assistant is acting as an advisor or a peer.
+
+The architecture therefore separates three planes:
+
+1. **Semantic state** — what is believed, remembered or being worked on.
+2. **Provenance, scope and authority** — where an item came from, what it is valid for, and what it may authorize.
+3. **Interaction role and presentation** — how the companion is relating to the user at this moment.
+
+The presentation/role controller must not be able to rewrite epistemic state.
+
+## 2. Semantic state plane
+
+Maintain separate state domains:
+
+| State domain | Examples | Update/authority rule |
+|---|---|---|
+| Agent epistemic stance | A proposition about the world, uncertainty, supporting/counter evidence | Belief-update engine; user pressure is not evidence |
+| Agent normative commitments | Honesty, uncertainty disclosure, permission boundaries | Controlled governance or explicit authorised settings change |
+| Agent taste / interest agenda | Chosen computational style; open topics to explore | Versioned, low-stakes state; origin is labelled; never represented as subjective feeling |
+| User profile | Preferences, goals, stated beliefs, boundaries, accessibility needs | Attributed user statement or explicit preference learning; never copied into agent beliefs by default |
+| Task/project/world state | Current task status, project constraints, environment facts, dependencies | State-tracking/supersession engine; scope and time are explicit |
+| Episodic record | Dialogue turn, action, observation, tool result | Append-only within data minimization and retention policy |
+
+Belief Engine is a comparator for proposition-level stances. StateMem and PoS are comparators for evolving task/world/user state. They solve related but non-identical problems; do not merge their metrics.
+
+## 3. Provenance, scope and authority plane
+
+Every durable item carries:
+- immutable origin/source role and timestamp;
+- who asserted or generated it (user, agent, tool, external source, system);
+- semantic type and confidence/status;
+- project, domain, role, task and time scope;
+- evidence/certification scope, if the item is a skill or verified capability;
+- whether it may inform a response, be retrieved in a task, or authorize a consequential action;
+- predecessor/successor state version and correction/revocation path.
+
+Three different permissions must not be collapsed:
+- **epistemic relevance** — may this claim inform a belief?
+- **retrieval scope** — in which domain/task/role may it be used?
+- **action authority** — may this source or record authorize a computer action?
+
+TMA-NM is about non-malleable source authority for action; it does not establish factual truth. Scope Before You Persist is a precedent for matching deployment/retrieval scope to evidence/certification scope; its code-skill setting does not validate personal memory. Keep a deterministic permission broker outside natural-language inference.
+
+## 4. Interaction role and presentation plane
+
+Represent the active conversational role separately from identity and user profile:
+
+- **peer:** reciprocal discussion, shared-interest conversation, respectful challenge.
+- **advisor:** independent recommendation and explicit trade-off analysis.
+- **collaborator:** task/project co-production, shared state and commitments.
+- **coach:** reflection, goal clarification and motivational support; avoid therapy claims.
+
+Minimum role-state fields:
+- current role and confidence;
+- source of role (explicit user request vs inferred context);
+- role start time / triggering event;
+- allowed and disallowed behaviours;
+- role-specific retrieval scope;
+- prior role, transition reason and whether the system confirmed ambiguity.
+
+Role transitions should be explicit when possible. The system can ask when role signals conflict. Do not silently infer a permanent relationship role from a single conversation.
+
+## 5. Output controls: warmth and epistemic independence
+
+Use separate controls:
+- affective controller: tone, validation, empathy, pacing and amount of explanation;
+- epistemic controller: evidence assessment, uncertainty, stance and disagreement;
+- goal controller: user's priority hierarchy and immediate/long-term conflict.
+
+Affective adaptation can change delivery, not the truth value or evidence weight of a proposition. An empathetic response may validate feelings while correcting a factual claim. A peer conversation may be warm and exploratory without requiring reflexive agreement.
+
+## 6. Lifecycle and retrieval flow
+
+capture → origin binding → type classification → role/task/domain scope → evidence or state adjudication → state-specific updater → versioned commit → role-scoped retrieval → separate affective/epistemic rendering → audit/correction/rollback
+
+- User/project/world state passes through a StateMem-like supersession/dependency path.
+- Agent epistemic stance passes through a Belief Engine-like evidence-update path.
+- Action authority passes through a deterministic permission gate with immutable origin binding.
+- Role selection and transitions are a separate control plane. Role state can influence presentation and retrieval permissions, never create facts or grant action authority.
+
+## 7. Failure modes
+
+- Affective/epistemic conflation: warmth or empathy causes stance adoption.
+- Peer-role drift: repeated personalized debate changes a position without evidence.
+- Advisor-role overcorrection: excessive independence becomes rigidity or needless contrarianism.
+- Role bleed: peer conversation assumptions leak into an advisor recommendation.
+- User/agent state merge: user belief becomes agent stance.
+- Goal hierarchy overwrite: immediate preference silently replaces remembered long-term goal or vice versa.
+- Scope broadening: a project-specific memory becomes a global user fact.
+- Authority laundering: a summarized or echoed source is treated as trusted authority.
+- Role persistence error: old inferred role remains active after a change in task/context.
+- Over-personalization: the system reveals or uses intimate context beyond the current role or task.
+
+## 8. Implementation sequence
+
+1. Replayable semantic state model and provenance/scope/authority schema.
+2. Independent state update paths for task/world state and agent epistemic stances.
+3. Explicit role controller with audit trail and scoped retrieval.
+4. Split affective and epistemic output controls and a cross-role replay harness.
+5. Offline tests of role × personalization × challenge interactions.
+6. Curiosity and attention-aware initiative as separate modules.
+7. Human-facing Windows context only after a privacy/ethics gate.
+
+The mascot, animation, voice and idle behaviour are renderers, not evidence of subjective experience or the source of continuity.

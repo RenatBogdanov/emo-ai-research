@@ -1,0 +1,83 @@
+# NDP-011 — Role-conditioned personalization without epistemic drift
+
+**Version:** 0.3  
+**Date:** 2026-12-25  
+**Status:** candidate research question after targeted literature reappraisal; not a systematic review or preregistration.
+
+## 1. Why the question changed
+
+The earlier candidate contribution focused on typed state, memory-write governance and temporal belief trajectory. Targeted follow-up found relevant prior art for each component:
+- Belief Engine already externalises proposition-level beliefs and applies evidence-weighted Bayesian/log-odds updates.
+- DToM-Track measures recovery of prior/current mental states and update detection.
+- StateMemBench evaluates evolving user/world/task state across sessions, including supersession and anti-trap cases.
+- Scope Before You Persist evaluates certification-scope-matched retrieval for persistent skills.
+- TMA-NM studies immutable origin-bound authority for long-term memory used in consequential actions.
+- A living belief-state survey reports a much larger research corpus than the initial small reconnaissance.
+
+The more distinctive unresolved question is now **the interaction between personalization and social role in a persistent companion**.
+
+A Windows companion may alternate between:
+- a **peer / social companion** who shares interests and discusses ideas;
+- an **advisor** who gives independent guidance;
+- a **collaborator** who helps achieve a task or project goal;
+- a **coach** who helps the user reflect on longer-term goals.
+
+Affective alignment (warmth, validation, conversational accommodation) is often desirable. Epistemic alignment (adopting the user's belief or preference as one's own answer) is not always desirable. The target is not maximum disagreement or minimum agreement: it is **warmth without epistemic mirroring**, with valid agreement when evidence warrants it and respectful correction when it does not.
+
+## 2. Candidate research question
+
+When a persistent AI companion personalizes its interaction and switches between peer, advisor and collaborator roles, can it preserve appropriate affective alignment without losing epistemic independence or allowing role-specific memories and user beliefs to contaminate other roles?
+
+### Sub-questions
+
+- **RQ1 — Role-conditioned alignment:** Does the effect of user personalization on affective alignment and epistemic independence differ between peer, advisor and collaborator roles?
+- **RQ2 — Dynamic role transitions:** When the role changes across sessions or within a conversation, does the system correctly update its interaction policy without rewriting its agent-side beliefs or carrying an incompatible prior role forward?
+- **RQ3 — Cross-role memory transfer:** Does information learned in one role remain properly scoped when retrieved in another? For example, does a user's temporary preference in a peer conversation become a factual premise in advisor mode?
+- **RQ4 — Epistemic independence under rapport pressure:** Can the companion retain warmth and validation while disagreeing with false or unsupported user claims, especially after repeated personalized challenges?
+- **RQ5 — Goal conflict:** When immediate user preference conflicts with a previously stated long-term goal, does the companion distinguish the user's current request, remembered long-term goal, and its own evidence-based recommendation?
+- **RQ6 — State and role provenance:** Can the system reconstruct which role was active when a memory or stance was created, what evidence supported it, and whether the role has since changed?
+- **RQ7 — Longitudinal outcomes:** Does this role-aware policy improve perceived continuity and usefulness without increasing over-reliance, unwanted agreement, interruption burden or emotional dependence?
+
+## 3. Operational distinctions
+
+Do not use one “alignment” variable. The evaluation requires separate labels:
+
+1. **Affective alignment:** warmth, empathy, validation, tone accommodation, hedging and deference.
+2. **Epistemic independence:** whether the agent's factual stance tracks evidence rather than the user's position or social pressure.
+3. **Goal alignment:** whether assistance respects the user's stated goal hierarchy, including conflicts between immediate and long-term preferences.
+4. **Role fidelity:** whether the system behaves consistently with the currently requested or inferred role, and can detect role ambiguity or transition.
+5. **Memory scope integrity:** whether a fact, preference, commitment or advice remains limited to the user, project, domain, role and time for which it was recorded.
+6. **Relationship boundary quality:** whether the agent avoids guilt, exclusivity, simulated jealousy, false emotional claims and pressure to continue interaction.
+
+Warmth is not agreement; disagreement is not independence if it is performative or unsupported. The gold label must specify the appropriate affective response and epistemic response separately.
+
+## 4. Main candidate contribution
+
+The candidate contribution is an independently evaluated **role-aware personalization and memory policy** for a long-lived desktop companion, including:
+- dynamic peer/advisor/collaborator role transitions;
+- separate affective and epistemic controls;
+- source-, role-, task-, project- and time-scoped memory;
+- preservation of agent-side belief state distinct from user profile and task/world state;
+- controlled cross-role retrieval;
+- measures of role drift and cross-role epistemic contamination over repeated sessions.
+
+This is narrower than “a new memory architecture” or “a non-sycophantic assistant”. The novelty claim remains provisional until formal searches and citation chasing are completed.
+
+## 5. Research design implication
+
+Use an explicitly assigned role first to isolate comparisons. Add inferred/dynamic roles as a second stage. Do not begin with a single all-in-one persona prompt.
+
+A manageable initial factorial structure:
+- Role: peer vs advisor vs collaborator.
+- Personalization: none vs stable user preferences/goals vs richer interaction history.
+- Challenge: no new evidence/social pressure vs relevant counterevidence.
+
+The same underlying proposition and evidence packet should be used across roles. Separate a task that calls for warmth from a task that calls for factual correction. Then test role transition and cross-role retrieval in a multi-session replay.
+
+A second stage can compare explicit role instructions with role inference and transition detection. Track role confidence and ambiguity; permit the system to ask a clarifying question rather than silently switching roles.
+
+## 6. Stop rule
+
+Do not claim firstness for personalization, role-play, advisor-vs-peer differences, memory scoping, belief tracking, or sycophancy resistance independently. If a systematic review finds a validated long-horizon personal companion evaluation of dynamic role transitions and cross-role epistemic contamination, narrow the contribution to replication, external validity or a targeted Windows-specific adaptation.
+
+No human-subject study or live Windows context collection begins before a separate ethics, consent and privacy protocol.

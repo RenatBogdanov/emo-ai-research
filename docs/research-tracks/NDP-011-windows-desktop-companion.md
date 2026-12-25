@@ -224,3 +224,17 @@ Revised search blocks to add to Q1–Q9:
 The first pilot is revised from three broad conditions to four interpretable comparisons: P0 prompt/history, P1 summary-memory, P2 structured Bayesian belief update (Belief Engine-style), P3 hybrid source-preserving write/update gate with temporal trajectory. It must distinguish epistemic stance, normative commitment, taste, interest, user profile and world knowledge. Full definitions and outcome measures are in [pilot protocol v0.2](../../deliverables/10-windows-companion/pilot-protocol-v0.2.md).
 
 Formal database retrieval, hit counts, full screening, independent product trials, benchmark execution and human-participant research remain outstanding.
+
+
+## Targeted evidence update v0.3 — role-conditioned personalization
+
+New source IDs NDP-S0029–NDP-S0034 are recorded in SOURCES.md. The most direct addition, Kelley & Riedl (2026), suggests that personalization can have different epistemic effects in advisor and peer roles even where affective alignment increases in both. StateMem and PoS cover evolving task/world state; Belief Engine covers proposition-level stance; Scope Before You Persist motivates retrieval scope; TMA-NM concerns action authority rather than truth.
+
+Additional exploratory search blocks:
+- Q13 role-conditioned personalization: (personalization OR "user profile" OR "interaction history") AND (peer OR advisor OR advice OR collaborator OR "social role") AND (sycophancy OR "epistemic independence" OR "affective alignment").
+- Q14 scope-aware persistence: ("memory scope" OR "scoped retrieval" OR "cross-task interference" OR "state tracking" OR supersession) AND (agent OR LLM OR "conversational assistant").
+- Q15 origin and authority: ("memory poisoning" OR provenance OR "origin-bound" OR "authority laundering") AND (LLM OR "AI agent") AND (memory OR retrieval OR action).
+
+These queries have not been executed as formal database searches. The living belief-state survey is a citation-discovery resource only, not NDP-011's search corpus or hit count.
+
+The candidate contribution has narrowed to a role-aware evaluation of long-lived personalization: whether the companion can gain warmth/affective alignment without role-dependent loss of epistemic independence, especially across transitions and cross-role memory retrieval. See [role-conditioned personalization rationale](../21-ndp-011-role-conditioned-personalization.md), [architecture v0.3](../../deliverables/10-windows-companion/architecture-hypotheses-v0.3.md) and [pilot v0.3](../../deliverables/10-windows-companion/pilot-protocol-v0.3.md).

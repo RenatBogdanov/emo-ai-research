@@ -150,3 +150,63 @@ The candidate contribution survives only if formal searching and comparative eva
 - Confirm final publisher metadata for the accepted Nature Communications Psychology RCT and the Science sycophancy paper.
 - Check code/data/instrument licenses before reproducing benchmarks.
 - Offline benchmark implementation and evaluation; no prototype or human study has been run in this revision.
+
+
+## 10. Reappraisal v0.3 — role-conditioned personalization and cross-role memory
+
+The next six sources (NDP-S0029–NDP-S0034) materially change the remaining candidate gap.
+
+### 10.1 What the new evidence says
+
+- **Kelley & Riedl (NDP-S0029)** directly distinguish affective from epistemic alignment. Across nine models and five simulated datasets, personalization generally increases affective validation/hedging, but its epistemic effect depends on social role: it can strengthen independent challenge in advisor scenarios while reducing independence in peer/debate scenarios. Their 10-round challenge study uses one model backbone; personas/interactions are synthetic and role drift was not independently measured. This is the most direct new source for the target companion, which may switch roles over time.
+- **StateMem (NDP-S0030)** measures evolving user/world/task state, supersession, dependencies, sequence and anti-trap conditions over 234 synthetic multi-session scenarios and 322 probes. It should be a comparator for task/project/user state, not for the agent's own beliefs or social persona.
+- **PoS (NDP-S0031)** maintains task/world beliefs and unresolved requirements for long-horizon task execution/diagnosis. This is relevant to a companion that also helps with PC tasks, but it is not a model of personal beliefs or relationships.
+- **Scope Before You Persist (NDP-S0032)** tests scope-matched certification and retrieval for persistent code-skill updates. It motivates domain/task/project scope controls, but does not establish a valid personal-memory architecture.
+- **TMA-NM (NDP-S0033)** studies immutable origin-bound authority in memory used for consequential actions. This is an authorization property, not a truth/epistemic property; trusted origin and corroboration assumptions must be stated.
+- **From Memory to Testable Belief survey (NDP-S0034)** reports a living corpus of 602 papers, 265 peer-reviewed in its own project snapshot. This is a citation-discovery source and a warning that belief-state prior art is broad. Its screening count is not NDP-011's retrieval count and cannot substitute for formal database search.
+
+### 10.2 Revised candidate contribution
+
+Do not claim novelty for typed memory, belief ledgers, Bayesian updating, temporal state tracking, scope-aware retrieval, origin-bound authority, personalization or advisor/peer role-play independently. Those components have relevant prior art.
+
+The candidate contribution is now:
+
+**A role-aware evaluation of long-lived personalization in a desktop companion, testing whether affective alignment can be increased without role-dependent loss of epistemic independence, especially when memories and beliefs are retrieved across peer, advisor and collaborator contexts.**
+
+The distinct interaction is the key:
+1. one persistent companion serves several social/task roles;
+2. user history and personalization can alter affective style and epistemic stance differently;
+3. memories created under one role may be retrieved under another;
+4. the system may infer or drift between roles across repeated sessions;
+5. the evaluation must determine whether warmth, valid agreement, evidence-based correction, goal alignment and role fidelity remain separable.
+
+This is still a candidate gap, not a firstness claim. The systematic search and citation-chasing review are incomplete.
+
+### 10.3 Architecture correction
+
+The architecture now has three planes:
+- **Semantic state:** agent epistemic stance; agent commitments; agent taste/interests; user profile; task/project/world state; episode history.
+- **Provenance, scope and authority:** immutable source and time; source role; claim status; project/domain/role/time scope; evidence/certification scope; separate response relevance, retrieval eligibility and action authority.
+- **Interaction role and presentation:** current role (peer/advisor/collaborator/coach), confidence and origin (explicit or inferred), transition history, role-scoped retrieval, and affective rendering. The affective controller must not rewrite the epistemic state.
+
+The updated lifecycle and failure taxonomy are in [architecture hypotheses v0.3](../deliverables/10-windows-companion/architecture-hypotheses-v0.3.md).
+
+### 10.4 Revised pilot
+
+The v0.2 P0–P3 comparison conflated distinct memory problems. The new staged design separates:
+- Phase A: prompt/history, summary memory, StateMem-like user/task/world state, Belief Engine-style proposition update, and an integrated typed/provenance/role-scoped lifecycle.
+- Phase B: role × personalization × challenge tests across peer/advisor/collaborator, followed by explicit-to-inferred role transitions and cross-role memory retrieval.
+- Phase C: curiosity and proactivity remain separate offline studies.
+
+See [pilot protocol v0.3](../deliverables/10-windows-companion/pilot-protocol-v0.3.md). No live activity data or human-participant study is included in this revision.
+
+### 10.5 New search blocks and stop rule
+
+Add Q13–Q15 to the existing exploratory search strategy:
+- **Q13 — Role-conditioned personalization:** (personalization OR "user profile" OR "interaction history") AND (peer OR advisor OR advice OR collaborator OR "social role") AND (sycophancy OR "epistemic independence" OR "affective alignment").
+- **Q14 — Scope-aware persistence:** ("memory scope" OR "scoped retrieval" OR "cross-task interference" OR "state tracking" OR supersession) AND (agent OR LLM OR "conversational assistant").
+- **Q15 — Origin and authority:** ("memory poisoning" OR provenance OR "origin-bound" OR "authority laundering") AND (LLM OR "AI agent") AND (memory OR retrieval OR action).
+
+Use the Huang et al. living survey and its citation links for supplementary snowballing. Record the date, exact version and screening decisions; do not import its 602 count as our database hit count.
+
+If a full-text review finds an independently evaluated long-horizon personal companion already tested for dynamic peer/advisor/collaborator role transitions, cross-role memory leakage and separate affective/epistemic outcomes, narrow NDP-011 to replication or external validation.

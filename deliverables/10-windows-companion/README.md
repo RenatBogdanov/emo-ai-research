@@ -6,13 +6,14 @@
 - Исследовательская карта: [evidence map](../../docs/19-windows-companion-evidence-map.md)
 - Поведенческая спецификация: [v0.1](behavioural-spec-v0.1.md)
 - Product feature scan: [CSV evidence table](product-feature-evidence.csv) · [six-product landscape](product-landscape.md)
-- Architecture hypotheses: [v0.1](architecture-hypotheses-v0.1.md) · [revised v0.2](architecture-hypotheses-v0.2.md)
-- Detailed offline evaluation: [pilot protocol v0.1](pilot-protocol-v0.1.md) · [revised v0.2](pilot-protocol-v0.2.md)
+- Architecture hypotheses: [v0.1](architecture-hypotheses-v0.1.md) · [v0.2](architecture-hypotheses-v0.2.md) · [role-aware v0.3](architecture-hypotheses-v0.3.md)
+- Detailed offline evaluation: [pilot v0.1](pilot-protocol-v0.1.md) · [v0.2](pilot-protocol-v0.2.md) · [role-aware v0.3](pilot-protocol-v0.3.md)
+- [Role-conditioned personalization rationale](../../docs/21-ndp-011-role-conditioned-personalization.md)
 - [Targeted evidence reappraisal v0.2](../../docs/20-ndp-011-evidence-reappraisal.md)
 
 ## Состояние
 
-Версия 0.1 — предварительная карта по web-index reconnaissance от 2026-12-25. Это не систематический обзор, не исчерпывающий market scan, не hands-on сравнение приложений и не подтверждённая архитектура. Targeted evidence reappraisal v0.2 добавляет пять источников и меняет candidate novelty claim и первый пилот.
+Версия 0.1 — предварительная карта по web-index reconnaissance от 2026-12-25. Это не систематический обзор, не исчерпывающий market scan, не hands-on сравнение приложений и не подтверждённая архитектура. Targeted evidence reappraisal v0.2–v0.3 добавляет одиннадцать источников поверх первого seed set; версия v0.3 сужает candidate novelty claim до role-conditioned personalization and cross-role memory.
 
 ## Что подготовлено
 
@@ -40,3 +41,12 @@
 - Состояния разделены на epistemic stance, normative commitment, taste, interest agenda, user profile и world knowledge.
 - Первый offline-пилот расширен до P0–P3, включая Bayesian baseline, write gate, provenance/scope и lifecycle recovery.
 - Human-outcome guardrails усилены на основании CHI 2026 context study, четырёхнедельного RCT и Science sycophancy experiments.
+
+
+## Изменения версии v0.3
+
+- Персонализация исследуется отдельно по affective alignment и epistemic independence.
+- Роль (peer / advisor / collaborator) стала фактором исследования, а не неявной стилистической настройкой.
+- Semantic state, provenance/scope/authority и role/presentation разделены на три плоскости.
+- StateMem-like task/world state, Belief Engine-like proposition stance и TMA-NM-like action authority не считаются одним типом памяти.
+- Offline pilot разделён на механизмный Phase A и role × personalization × challenge Phase B; динамические переходы и cross-role retrieval тестируются отдельно.
