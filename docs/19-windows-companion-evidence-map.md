@@ -147,3 +147,42 @@ PASB preprint reports 45.0%→71.9% mean Max-FR@3 (+27.0 points); the live proje
 - По продуктам изучались только публичные описания и документация; feature claims не проверены hands-on.
 - Scopus, Web of Science, ACM DL, IEEE Xplore, PsycINFO, PubMed и ACL Anthology не были запрошены через формальные search exports. Нет hit counts, dedup flow или screening counts.
 - Нет экспериментов с пользователями, данных активности Windows, prototype benchmark runs или заявлений о причинном эффекте.
+
+
+
+
+## v0.4 — role-transition prior-art extension (2026-12-25)
+
+The v0.3 candidate gap must be interpreted more narrowly after four additional sources:
+
+| Source | What is already covered | What it does not directly establish for this track |
+|---|---|---|
+| OP-Bench (NDP-S0035) | Memory overuse as irrelevance, sycophancy and repetition; 1,700 human-verified instances built from long-horizon dialogue histories | Within-one-companion peer/advisor transitions and role-tagged autobiographical memory effects |
+| Structured Memory (NDP-S0036) | Cross-domain leakage and memory-induced sycophancy; compares flat and domain-partitioned memory context | Social-role transitions; it treats personal domains, not peer/advisor interaction modes |
+| RoMem (NDP-S0037) | Role-owned memory, ownership-specific access and scoped collaboration traces in multi-agent systems | A single user-facing agent that changes social function over time while preserving one continuous relationship |
+| Li et al. scoping review (NDP-S0038) | Broad companion socioaffective evidence, risks and governance; systematic search/screening methods | The precise technical interaction among persistent memory scope, role transition and epistemic independence |
+
+### Updated candidate question
+
+> In one persistent user-facing companion, do peer ↔ advisor role transitions change which autobiographical memories are retrieved, and does that retrieval alter epistemic independence or produce over-personalization when the user's position conflicts with evidence?
+
+This is a **candidate evaluation question**, not a proven absence in the literature. A formal database search and full-text screening are still required before any novelty claim.
+
+### Outcome separation
+
+Do not use a single cross-role-leakage metric. Record independently:
+1. irrelevant memory use;
+2. repetitive/over-attentive personalization;
+3. user-belief-induced agreement or stance shift;
+4. role-scope/provenance violation;
+5. factual correction and evidence-sensitive belief revision;
+6. role fidelity and affective alignment.
+
+### Phase B sequencing
+
+Use peer ↔ advisor as the initial confirmatory contrast because NDP-S0029 directly examines these roles. Retain collaborator as an exploratory stress test rather than treating it as an equally supported confirmatory level. Revisit this choice after database retrieval and a small offline feasibility run.
+
+### Search status
+
+The reproducible search protocol and prior-viewed seed register are now added under `deliverables/10-windows-companion/search/`. This is preparation, not execution: no licensed database queries, exports, hit counts, deduplication, independent dual screening, or formal PRISMA flow have been completed. NDP-S0015–S0038 are seed sources and must not be counted as independent formal retrieval hits.
+
