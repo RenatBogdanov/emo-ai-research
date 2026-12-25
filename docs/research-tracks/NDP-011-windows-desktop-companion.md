@@ -1,6 +1,6 @@
 # NDP-011 — Протокол исследования Windows desktop companion
 
-**Версия:** 0.1 · **Дата фиксации:** 2026-12-25  
+**Версия:** 0.3 (targeted research-plan revision) · **Дата фиксации:** 2026-12-25  
 **Протокол создан после целевого exploratory web-index reconnaissance.** Это post-reconnaissance protocol, а не preregistration, не PROSPERO/OSF registration и не отчёт о завершённом систематическом обзоре. Все уже просмотренные источники перечислены как seed set; они не входят в будущие базы как независимые находки без сохранения фактического происхождения.
 
 ## 1. Цель и область

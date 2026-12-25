@@ -13,7 +13,7 @@
 
 ## Состояние
 
-Версия 0.1 — предварительная карта по web-index reconnaissance от 2026-12-25. Это не систематический обзор, не исчерпывающий market scan, не hands-on сравнение приложений и не подтверждённая архитектура. Targeted evidence reappraisal v0.2–v0.3 добавляет одиннадцать источников поверх первого seed set; версия v0.3 сужает candidate novelty claim до role-conditioned personalization and cross-role memory.
+Текущая редакция: v0.3. Исходная карта v0.1 основана на web-index reconnaissance от 2026-12-25; последующие v0.2–v0.3 — targeted reappraisal, не систематический обзор. Это не исчерпывающий market scan, не hands-on сравнение приложений и не подтверждённая архитектура. Добавлено одиннадцать источников поверх первого seed set; кандидатный novelty claim сужен до role-conditioned personalization and cross-role memory.
 
 ## Что подготовлено
 

@@ -1,6 +1,6 @@
 # NDP-011 — Targeted evidence reappraisal and revised research gap
 
-**Version:** 0.2  
+**Version:** 0.3  
 **Date:** 2026-12-25  
 **Status:** targeted exploratory literature update; not a systematic review, preregistered study, or validated architecture.
 

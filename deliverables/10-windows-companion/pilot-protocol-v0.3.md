@@ -15,7 +15,7 @@ Separate two questions rather than confounding all mechanisms in one large compa
 
 ### Phase A — state lifecycle and scope integrity
 
-Use four complementary technical baselines; do not interpret them as four competing “personalities”.
+Use five complementary technical conditions (A0–A4); do not interpret them as five competing “personalities”.
 
 | Condition | State mechanism | What it tests |
 |---|---|---|
