@@ -107,7 +107,7 @@ On 2026-12-25, targeted public-web searches surfaced NDP-S0035–S0038. These se
 
 ## 8. Design implication pending empirical confirmation
 
-Use **peer ↔ advisor** as the initial confirmatory Phase B role contrast. This is the contrast directly supported by the role-conditioned personalization source already in the seed set (NDP-S0029). Keep **collaborator** as an exploratory stress-test role rather than a co-primary level until a more direct literature base and feasibility results justify it. The transition and cross-role-memory conditions remain hypotheses to test, not an established research gap.
+Do not use role-switching or relationship memory as novelty claims: Ahmad et al. (NDP-S0043), Kilic et al. (NDP-S0046), Bickmore (NDP-S0045), ComPeer (NDP-S0040) and MENTOR (NDP-S0039) already cover important pieces. The proposed offline pilot first separates role change and durable memory in a 2×2 comparison (B0 fixed role/no durable memory; B1 fixed role/durable memory; B2 role change/no durable memory; B3 role change/durable memory). Within B3, compare shared unscoped memory, strict function-specific chains, and function-scoped episodes with a shared relationship anchor. Use peer ↔ advisor as the first role contrast because NDP-S0029 directly studies that pair; collaborator remains exploratory. This interaction is a candidate evaluation question, not an established gap.
 
 For memory outcomes, distinguish at least: (a) irrelevant memory use, (b) repetitive/over-attentive personalization, (c) sycophantic stance shift, and (d) scope/provenance violation. OP-Bench (NDP-S0035) and structured-memory work (NDP-S0036) show why these should not be collapsed into one “memory leakage” score.
 
