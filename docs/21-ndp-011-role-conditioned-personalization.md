@@ -81,3 +81,17 @@ A second stage can compare explicit role instructions with role inference and tr
 Do not claim firstness for personalization, role-play, advisor-vs-peer differences, memory scoping, belief tracking, or sycophancy resistance independently. If a systematic review finds a validated long-horizon personal companion evaluation of dynamic role transitions and cross-role epistemic contamination, narrow the contribution to replication, external validity or a targeted Windows-specific adaptation.
 
 No human-subject study or live Windows context collection begins before a separate ethics, consent and privacy protocol.
+
+
+## v0.5 correction — distinguish role identity from social function
+
+A further literature pass prevents a broad claim about role switching or role-scoped memory:
+
+- **MENTOR (NDP-S0039)** directly studies identity drift under multi-user/persona switching and proposes isolated role chains. This is close prior art for identity isolation and retrieval boundaries.
+- **ComPeer (NDP-S0040)** evaluates a one-week peer-support agent with dialogue history and proactive event-aware messages (N=24), but keeps a fixed peer role.
+- **Liao (NDP-S0041)** proposes a role-adaptive AI companion in elementary book-talk contexts, with multiple stakeholder functions.
+- **Rogge (NDP-S0042)** and **Ahmad et al. (NDP-S0043)** provide earlier companion-category and personality-adaptive conversational-agent design prior art.
+
+The defensible working distinction is not "an agent can switch roles" or "role-scoped memory is new". It is the interaction between **one continuing user**, **one persistent companion identity/relationship**, and **a changing social function** (e.g., peer ↔ advisor). That interaction may require different retrieval rules from MENTOR's separation of distinct users/personas. Whether this exact intersection has been evaluated already is unknown until formal database searches and screening are complete.
+
+The current Phase B should therefore be treated as an evaluation of relationship continuity, function fidelity and epistemic independence, not a proposed new general role-memory architecture. Compare strict role-chain isolation, shared user memory, and function-scoped episodic retrieval with a shared relationship layer. Keep collaborator exploratory until search and feasibility results support it.
