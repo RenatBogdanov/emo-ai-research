@@ -44,6 +44,6 @@
 
 - Расширенная разведка выявила существенное покрытие по всем трём ролям: ASAQ/HADQ/CI-Tex; Dialogue-SWE-Bench и SWE-chat; player studies по NPC coherence, perceived believability/trust/engagement; HEART-Bench и PersonaEval. Источники NDP-S0028–NDP-S0046 зарегистрированы в SOURCES.md.
 - Уточнён главный вывод: отсутствие исследований/метрик в любой из трёх ролей уже нельзя предполагать. Потенциальная ниша — не новая универсальная шкала, а проверка переносимости измерений и связей между human ratings, поведенческими traces и независимыми task/player outcomes.
-- Добавлена 38-полевая extraction matrix, её заголовки включены в CI. Проверено точное совпадение заголовков между CSV и tools/check_repository.py.
+- Создана 38-полевая extraction matrix; выполнен первый pilot extraction для 12 разных instruments/frameworks/corpora. CI проверяет заголовок шаблона, структуру пилотной матрицы, уникальность measure_id и обязательные поля provenance/status.
 - Протокол дополнен запросами по interactive coding agents, валидности LLM evaluators и NPC/player outcomes. Seed/prior-viewed set: NDP-S0028–NDP-S0046; formal Scopus/WoS/ACM/IEEE/PsycINFO/PubMed/ACL database searches, hit counts, deduplication and full screening ещё не завершены.
 - Новых human-subject studies, пользовательских данных или benchmark runs не проводилось. Это exploratory map; выводы о полноте и первенстве пока запрещены.
