@@ -32,6 +32,8 @@
 
 | 2026-12-25 | NDP-011 v0.4 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Зафиксированы NDP-S0035–S0038, reproducible search protocol v0.1, screening-seed register и корректировка Phase B (peer ↔ advisor confirmatory; collaborator exploratory). Formal database search по-прежнему не выполнен; hit counts, exports и dedup отсутствуют. | Draft, не влит; следующий шаг — database retrieval/export и независимый screening |
 
+| 2026-12-25 | NDP-011 v0.5 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Расширен seed-set NDP-S0039–S0043: MENTOR (ACL 2026), ComPeer (UIST 2024, N=24, one week), role-adaptive companion framework (Liao 2026), artificial-companion systematic review и PACA design-science work. Candidate boundary уточнена до одного пользователя и одного непрерывного компаньона, меняющего социальную функцию; отличать identity isolation от within-relationship functional adaptation. Formal database retrieval по-прежнему не выполнен. | Draft, не влит; нужен systematic retrieval and screening |
+
 ## Правила журнала
 
 - Не переписывать старый результат без отдельной записи о коррекции.
