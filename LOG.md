@@ -36,6 +36,8 @@
 
 | 2026-12-25 | NDP-011 v0.6 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Full-text reappraisal Ahmad et al. (NDP-S0043) confirms selectable social roles and situational switching even within one session are established design prior art. Novelty claim further narrowed: evaluate how mode switches interact with durable cross-session memory retrieval and evidence-based agent stance. Added Q-R5 for personality-adaptive CA and within-session role-change literature; source/seed appraisal and architecture constraints updated. | Draft, не влит; exact intersection remains unverified pending formal search |
 
+| 2026-12-25 | NDP-011 v0.7 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Добавлены NDP-S0044–S0046: TrawMem (task roles of memory items), Bickmore 2005 (two-month fixed-role relational agent with persistent memory, N=21), Kilic et al. 2023 (digital-companion role switching/merging; two user studies + expert prototype). Pilot separated role adaptation and durable memory with a 2×2 comparator before retrieval-policy ablation. Это prior-art correction, не claim о новизне. | Draft, не влит; exact intersection remains unverified pending formal search |
+
 ## Правила журнала
 
 - Не переписывать старый результат без отдельной записи о коррекции.
