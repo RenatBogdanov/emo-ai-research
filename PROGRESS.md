@@ -1,6 +1,6 @@
 # Прогресс проекта
 
-Обновлено: 2026-12-25 после exploratory-аудита NDP-008 (PR #4) и фиксации его слияния.
+Обновлено: 2026-12-25. NDP-008 опубликован; NDP-010 открыт как exploratory measurement-validity audit (Issue #11).
 
 | Этап | Работы | Статус | Что подтверждено / что осталось |
 |---|---|---|---|
@@ -36,3 +36,14 @@
 - Предварительная ниша сужена до внешней/критериальной валидности: насколько synthetic role-play, in-situ memory, preference update и реальные человеческие outcomes можно связать на одной системе и одних заранее определённых метриках.
 - Отдельно зарегистрированы права на REMP и ICMI data; никакие внешние наборы или пользовательские данные не копировались в репозиторий.
 - Следующий этап: расширить воспроизводимый поиск и полнотекстовый скрининг; затем, при соблюдении лицензий, воспроизвести технические benchmark baseline-и. Human-subject research отложен до отдельной этической процедуры.
+
+
+## Отдельный исследовательский трек NDP-010 — валидность измерений и переносимость
+
+[Issue #11](https://github.com/RenatBogdanov/emo-ai-research/issues/11) · [Протокол](docs/research-tracks/NDP-010-measurement-validity-audit.md) · [Первичная карта новизны/измерений](docs/18-measurement-landscape-and-novelty-audit.md)
+
+- Первичная разведка показывает, что широкая рамка естественности взаимодействия не уникальна: уже существуют ASAQ (19 конструктов), HADQ (Capacity × Alignment × Levers × Outcomes), CI-Tex и multi-domain agent benchmarks.
+- Поэтому NDP-010 не строит новую универсальную шкалу. Он проверит validity evidence и domain transfer для трёх ролей: developer/work agents, general assistants и NPCs.
+- Создана extraction matrix для measure × construct × context × validation properties.
+- Использованные seed papers уже просмотрены до фиксации поискового протокола и отдельно исключаются из retrieval counts. Scopus/WoS/ACM/IEEE/PsycINFO/PubMed/ACL database-specific searches, дедупликация и систематический скрининг ещё не завершены.
+- Новых human-subject studies, пользовательских данных или benchmark runs не проводилось. Это exploratory map; выводы о полноте/приоритете пока запрещены.
