@@ -68,3 +68,12 @@
 - Corrected the remaining candidate boundary: role adaptation and relationship memory are each prior art separately. Candidate evaluation now concerns their interaction in a persistent LLM companion, including memory retrieval and evidence-sensitive stance when social function changes for the same user.
 - Added Q-R6, updated the seed exclusion range to NDP-S0015–S0046, and created a 2×2 role-change × durable-memory comparator before retrieval-policy ablation.
 - Formal database searches/exports and independent screening remain unexecuted. PR #14 remains draft/open/unmerged.
+
+
+## 2026-12-25 — NDP-011 v0.8 LifeSide prior-art correction
+
+- Added NDP-S0047 LifeSide, a direct 2026 benchmark for lifelong digital companions: 2,000 simulated personas, 24–36 month timelines, 111,674 tasks; covers memory tracking, user understanding, privacy and emotional companionship.
+- Added dataset rights record NDP-D0009. Official source repo is linked from the paper; data/code redistribution terms were not independently confirmed and no data were downloaded.
+- Removed any implication that a new general-purpose long-horizon companion benchmark is needed. Candidate extension is limited to explicit peer/advisor mode switching and evidence-sensitive agent stance in long-horizon same-user interaction, which the checked LifeSide task taxonomy does not explicitly score.
+- Added Q-R7 and LifeSide comparison notes to evidence map, architecture and pilot. NDP-S0015–S0047 are prior-viewed seeds, excluded from independent formal database hit counts.
+- Formal database searches, hit counts, exports and screening remain unexecuted. PR #14 remains draft/open/unmerged.
