@@ -225,3 +225,14 @@ Three additional sources (NDP-S0044–S0046) clarify that the two ingredients of
 ### Consequence for the study question
 
 The research must not claim to introduce (a) social-role switching, (b) persistent relationship memory, or (c) task-sensitive memory selection. The candidate evaluation is their *interaction*: for the same user, does switching a persistent LLM companion between social functions alter retrieval of autobiographical memories and the agent's evidence-based stance, and can those effects be separated from simple style adaptation? Direct empirical evidence for this exact intersection has not yet been established by this reconnaissance; absence cannot be claimed before formal search and full screening.
+
+
+## v0.8 — LifeSide is a close benchmark precedent (2026-12-25)
+
+**LifeSide (NDP-S0047)** is a direct benchmark-level antecedent for long-horizon AI companionship. It evaluates a simulated Memory–Emotion–Environment loop with 2,000 census-grounded personas, 24–36 month trajectories and 111,674 tasks. Its taxonomy covers episodic memory/event-chain tracking, implicit inference/temporal user modeling, contextual disclosure/boundary defense, and emotional companionship; the authors report that existing models still struggle to sustain these capabilities. This means NDP-011 must not claim to introduce lifelong companion evaluation, long-horizon memory + emotional support, or longitudinal user-state modeling.
+
+LifeSide is not a direct test of our current narrow interaction: its task taxonomy does not explicitly include peer/advisor social-function switching or an agent-side epistemic-independence/justified-disagreement endpoint. Its user worlds/dialogues are multi-agent simulations; an LLM judge evaluates companionship with privileged access to hidden user states. It is an essential comparator, but not a real-user longitudinal trial. The paper links source code; data/code reuse rights have not been independently verified, so no data were downloaded.
+
+### Updated candidate evaluation question
+
+Can the LifeSide-style long-horizon companion problem be extended with a preregistered **social-function × durable-memory** contrast, measuring whether peer/advisor mode changes alter autobiographical-memory retrieval and evidence-sensitive stance for one continuing user? The distinct contribution, if any, would be an evaluation slice/bridge—not a new general companion benchmark or memory architecture. This remains provisional pending formal search and a full source-level screening.
