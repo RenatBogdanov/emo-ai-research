@@ -17,6 +17,9 @@
 |---|---|---|---|---|---|
 | ARC-2026-12-25 | Пользовательский архив Downloads.rar | Внутренний архив; SHA-256: `22e9444ec2e3310dd11aca71879ed8afc2229447807f742ff66aa8117804cf28` | Входной архив проекта, не научная публикация | Состав и SHA-256 файлов — [manifest](incoming/2026-12-25/manifest.md); оригинальные бинарные материалы не перенесены в Git | Целостность архива зафиксирована; отдельные публикации не проверены автоматически |
 | GOV-REF-001 | DenisSergeevitch/whales2human — публичные правила исследовательского процесса | [GitHub repository](https://github.com/DenisSergeevitch/whales2human) | Методологический образец workflow, не научный источник по цифровой личности | Использованы как вдохновение для frozen plans, source ledger, negative results и PR review; исследовательские данные не копировались | Просмотрены README, AGENTS, CONTRIBUTING, REVIEW, PR template, issue template, LOG и SOURCES на 2026-12-25 |
+| GOV-REF-002 | GitHub Docs — Classifying your repository with topics | [Official documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics) | Официальная документация платформы, не научный источник | Использована для проверки правил GitHub topics и метаданных About; сведения о платформе, не научные утверждения | Просмотрена 2026-12-25 |
+| GOV-REF-003 | GitHub Docs — Syntax for issue forms | [Official documentation](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms) | Официальная документация платформы, не научный источник | Использована для структуры YAML Issue Forms, типов полей и dropdown multiple | Просмотрена 2026-12-25 |
+| GOV-REF-004 | GitHub Docs — About READMEs | [Official documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) | Официальная документация платформы, не научный источник | Использована как справка по назначению README и contributor onboarding | Просмотрена 2026-12-25 |
 
 ## Научные источники NDP-008
 
@@ -58,6 +61,7 @@
 | 2026-12-25 | @RenatBogdanov · [#1](https://github.com/RenatBogdanov/emo-ai-research/pull/1) | Аудит входного архива | ARC-2026-12-25; аналитические материалы пользователя. Не заявлено, что все индивидуальные публикации были прочитаны или независимо верифицированы |
 | 2026-12-25 | @RenatBogdanov · [#2](https://github.com/RenatBogdanov/emo-ai-research/pull/2) | Перенос редакторского процесса | GOV-REF-001 использован только как образец планов, журналов, реестра источников и ревью; научные данные из whales2human не использовались |
 | 2026-12-25 | @RenatBogdanov · [#4](https://github.com/RenatBogdanov/emo-ai-research/pull/4) | NDP-008: аудит внешней валидности длинных persona/memory benchmark-ов | NDP-S0001–NDP-S0014 и NDP-D0001–NDP-D0008; метаданные сверялись с proceedings/arXiv, ключевые страницы и релевантные passages просмотрены; полный текст REMP проверен, по остальным статус чтения отмечен в таблице; наборы не скачивались и participant-level data не получались |
+| 2026-12-25 | @RenatBogdanov · [#8](https://github.com/RenatBogdanov/emo-ai-research/pull/8) | README, русскоязычное сообщество, Code of Conduct и GitHub Issue Forms | GOV-REF-002–GOV-REF-004 использованы как справка по возможностям GitHub; новые научные публикации, датасеты и эмпирические утверждения не использовались |
 
 ## Минимальная запись для новой публикации
 
