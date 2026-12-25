@@ -50,6 +50,8 @@
 
 | 2026-12-25 | NDP-011 v1.3 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | CI run [#51799924594](https://github.com/RenatBogdanov/emo-ai-research/actions/runs/51799924594) успешно проверил точную header-only 27-column annotation template; run #51799682192 отдельно проверил scenario-bank schema. Оба — структурные проверки, не валидация научной разметки. | Draft, не влит; independent double annotation remains pending |
 
+| 2026-12-25 | NDP-011 v1.4 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Зафиксировано, что OpenAlex public Works API endpoint не отдал выдачу через доступный интерфейс; OpenAlex помечен not searched, hit counts/exports не заявлены. Scite не является зависимостью; доступный слой — public publisher, ACL Anthology, arXiv records и source ledger. | Draft, не влит; formal database coverage remains incomplete |
+
 ## Правила журнала
 
 - Не переписывать старый результат без отдельной записи о коррекции.
