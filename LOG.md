@@ -34,6 +34,8 @@
 
 | 2026-12-25 | NDP-011 v0.5 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Расширен seed-set NDP-S0039–S0043: MENTOR (ACL 2026), ComPeer (UIST 2024, N=24, one week), role-adaptive companion framework (Liao 2026), artificial-companion systematic review и PACA design-science work. Candidate boundary уточнена до одного пользователя и одного непрерывного компаньона, меняющего социальную функцию; отличать identity isolation от within-relationship functional adaptation. Formal database retrieval по-прежнему не выполнен. | Draft, не влит; нужен systematic retrieval and screening |
 
+| 2026-12-25 | NDP-011 v0.6 | [#14](https://github.com/RenatBogdanov/emo-ai-research/pull/14), draft | Full-text reappraisal Ahmad et al. (NDP-S0043) confirms selectable social roles and situational switching even within one session are established design prior art. Novelty claim further narrowed: evaluate how mode switches interact with durable cross-session memory retrieval and evidence-based agent stance. Added Q-R5 for personality-adaptive CA and within-session role-change literature; source/seed appraisal and architecture constraints updated. | Draft, не влит; exact intersection remains unverified pending formal search |
+
 ## Правила журнала
 
 - Не переписывать старый результат без отдельной записи о коррекции.
