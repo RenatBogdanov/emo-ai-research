@@ -88,6 +88,7 @@
 | 2026-12-25 | @RenatBogdanov · [#1](https://github.com/RenatBogdanov/emo-ai-research/pull/1) | Аудит входного архива | ARC-2026-12-25; аналитические материалы пользователя. Не заявлено, что все индивидуальные публикации были прочитаны или независимо верифицированы |
 | 2026-12-25 | @RenatBogdanov · [#2](https://github.com/RenatBogdanov/emo-ai-research/pull/2) | Перенос редакторского процесса | GOV-REF-001 использован только как образец планов, журналов, реестра источников и ревью; научные данные из whales2human не использовались |
 | 2026-12-25 | @RenatBogdanov · [#4](https://github.com/RenatBogdanov/emo-ai-research/pull/4) | NDP-008: аудит внешней валидности длинных persona/memory benchmark-ов | NDP-S0001–NDP-S0014 и NDP-D0001–NDP-D0008; метаданные сверялись с proceedings/arXiv, ключевые страницы и релевантные passages просмотрены; полный текст REMP проверен, по остальным статус чтения отмечен в таблице; наборы не скачивались и participant-level data не получались |
+| 2026-12-25 | @RenatBogdanov · [#7](https://github.com/RenatBogdanov/emo-ai-research/pull/7) | NDP-009: North Star естественного интерактивного ИИ, construct map и evidence-gated roadmap | NDP-S0015–NDP-S0027; NDP-D0009–NDP-D0014. Полные тексты/методы и publisher/author pages проверены по каждому источнику в объёме, указанном в карточке; DIAL используется как practitioner benchmark с отмеченной разницей знаменателей; preprints отделены от peer-reviewed works; внешние данные не копировались |
 
 ## Минимальная запись для новой публикации
 
