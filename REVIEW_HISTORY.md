@@ -42,3 +42,13 @@
 - Revised confirmatory Phase B role contrast to peer ↔ advisor; collaborator is exploratory because direct source support is currently thinner.
 - Limitations: seed register is not a screening log; all NDP-S0015–S0038 records are excluded from any future independent hit count. No independent second screener, formal PRISMA flow, benchmark run, prototype, or human-participant study exists.
 - PR #14 remains draft/open/unmerged. No merge was performed.
+
+
+## 2026-12-25 — NDP-011 v0.5 role-continuity reassessment
+
+- Added seed/prior-art records NDP-S0039–S0043: MENTOR (Findings ACL 2026), ComPeer (UIST 2024), Liao's role-adaptive companion framework (2026), Rogge's systematic review (2023), and Ahmad et al.'s personality-adaptive CA design principles (2022).
+- Material novelty correction: role switching, role isolation, role-owned memory, peer companions with memory/proactivity, and role-adaptive companion designs are all prior art. The remaining candidate boundary is one continuing user + one persistent companion + changing social function while maintaining relationship identity and epistemic independence. This is not yet an established gap.
+- Revised search protocol's seed exclusion to NDP-S0015–S0043 and explicitly includes identity switching, same-user functional switching, relationship continuity, autobiographical memory and epistemic outcomes.
+- Proposed comparator design distinguishes multi-identity role-chain isolation, shared user memory, and role/function-scoped episodic retrieval with shared relationship anchor.
+- Formal database retrieval, exports, counts and screening remain unexecuted; no prototype, benchmark or human study is claimed.
+- PR #14 remains draft/open/unmerged.
