@@ -186,3 +186,22 @@ Use peer ↔ advisor as the initial confirmatory contrast because NDP-S0029 dire
 
 The reproducible search protocol and prior-viewed seed register are now added under `deliverables/10-windows-companion/search/`. This is preparation, not execution: no licensed database queries, exports, hit counts, deduplication, independent dual screening, or formal PRISMA flow have been completed. NDP-S0015–S0038 are seed sources and must not be counted as independent formal retrieval hits.
 
+
+
+## v0.5 — role continuity vs identity isolation (2026-12-25)
+
+Five more records (NDP-S0039–S0043) prevent a broad novelty claim:
+
+- **MENTOR (ACL Findings 2026; NDP-S0039)** directly addresses identity drift under frequent multi-user/persona switching and uses global event history plus isolated per-role chains. It is a close technical comparator, but its problem is maintaining distinct identities/personas, not necessarily one user's companion changing social function while remaining the same relationship partner. Its reported gains are on BEAM-SWITCH, not a human longitudinal study.
+- **ComPeer (UIST 2024; NDP-S0040)** evaluates a single-user proactive peer-support agent using dialogue history and event reflection over one week with N=24. It supplies a human-interaction comparator, but remains a fixed peer role.
+- **Liao (2026; NDP-S0041)** proposes role-adaptive AI companions across stakeholder functions in an elementary education setting. This establishes conceptual role-adaptive-companion prior art; its published abstract describes a comparative study and proposed framework, not direct evidence on persistent same-user cross-mode memory.
+- **Rogge (2023; NDP-S0042)** reviews artificial companion definitions and categories, including overlapping friend and assistance functions.
+- **Ahmad et al. (2022; NDP-S0043)** provide personality-adaptive conversational-agent design principles in mental-health care.
+
+### Narrowed candidate question (not a novelty claim)
+
+> For one continuing user and one persistent companion, how should a stable relationship identity coexist with changes in social function (e.g., peer ↔ advisor), and how do autobiographical-memory retrieval and source beliefs affect epistemic independence during those transitions?
+
+This distinction is between **identity isolation** (do not conflate different users/personas) and **within-relationship functional adaptation** (the same companion serves different conversational functions for the same person). MENTOR addresses the former directly; ComPeer addresses a fixed peer relationship; Liao supplies role-adaptive design context. Whether the exact intersection has already been tested remains unknown pending formal retrieval and screening.
+
+The revised search protocol now explicitly searches the intersection and marks NDP-S0015–S0043 as prior-viewed seed records excluded from independent formal hit counts.
