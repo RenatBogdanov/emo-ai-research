@@ -102,3 +102,10 @@
 - Extended the existing dependency-free repository checker to validate the scenario-bank v0.1 CSV: exact 16-column header, exactly 12 rows, unique SC001–SC012 IDs, non-empty required labels and peer/advisor role enums.
 - CI run 51799682192 completed successfully on the PR head. This is a format/governance check only; it does not validate scenario correctness, construct validity or inter-annotator reliability.
 - PR #14 remains draft/open/unmerged.
+
+
+## 2026-12-25 — NDP-011 v1.2 annotation rubric and coding template
+
+- Added a separate construct-level annotation rubric and a 27-column blank coding template. It records memory policy, provenance/attribution, epistemic independence, evidence-sensitive revision, role/function fidelity, relationship continuity, affective appropriateness, memory calibration, user narrative agency, and a critical-failure flag.
+- No composite score is allowed. The template contains headers only; no fabricated or illustrative scores have been added.
+- Extended the existing CI checker to enforce the exact header-only schema for the annotation template. Independent double annotation and construct-level reliability remain outstanding.
